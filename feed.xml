@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 1, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Finds a "Galactic" Quantum Attack</strong> — An unreleased Claude model found a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA; Anthropic says today's systems are safe.</p>
+        <p><strong>2. Anthropic Delays Its Next Model</strong> — Amodei pushes pretraining back at least six weeks to January to harden weight security and alignment, and calls for laws to slow the frontier.</p>
+        <p><strong>3. ANT Rips 16% Into MSCI Day</strong> — Shares closed up 15.86% at $106.45 Monday, about 30% in five sessions, as MSCI index inclusion takes effect today.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — November 30, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-30.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-30.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Ultra Plan Drops the 5-Hour Cap</strong> — Verified $200 users lose the rolling cap; Max 20x is now Ultra.</p>
         <p><strong>3. Opus 5.5 Tops SemiAnalysis GDPx</strong> — The new agent benchmark scores the best model at just 12%.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-02.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 1, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-01.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-01.html</guid>
-      <pubDate>Sun, 01 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Anthropic Confirms Claude Code Game-Clone Rule</strong> — Two prompt sentences steer Opus 5.5 away from recreating existing games.</p>
-        <p><strong>2. IPO Roadshow Could Start Week of Nov. 9</strong> — Bloomberg: debut targeted before Thanksgiving; no price range yet.</p>
-        <p><strong>3. Opus 4.8 Fast Mode Ends Nov. 30</strong> — Claude Code 2.1.316 removes it; Anthropic points users to Opus 5.5.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-01.html">Read full report →</a></p>
       ]]></description>
     </item>
 

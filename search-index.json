@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Claude AI Daily Brief &mdash; December 1, 2026 | Claude Finds a Theoretical Quantum Attack on Post-Quantum Crypto",
+    "description": "December 1, 2026: An unreleased Claude model found a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, Amodei delays Anthropic's next model to January, and ANT jumps 16% into MSCI inclusion.",
+    "url": "reports/claude-ai-daily-2026-12-01.html",
+    "headlines": [
+      "Claude Finds a Theoretical Quantum Attack on Post-Quantum Crypto",
+      "Amodei Delays Anthropic's Next Model to January",
+      "Team Plans Switch to Unified Claude Today",
+      "Claude Code 2.1.333: The Anti-Hang Release",
+      "Cryptographers: Significant, Not Scary",
+      "Infor Brings Claude to the Factory Floor",
+      "ANT Rips 16% as MSCI Inclusion Kicks In",
+      "Show the Danger, Then Hit the Brakes"
+    ],
+    "snippet": "Claude AI Daily Brief — December 1, 2026 | Claude Finds a Theoretical Quantum Attack on Post-Quantum Crypto ● Tuesday, December 1, 2026 Claude AI Daily Brief — December 1, 2026 Covering the latest from the platform · Edition #277 TL;DR — Today’s Top 3 Takeaways 1. Claude Finds a \"Galactic\" Quantum A"
+  },
+  {
     "date": "2026-11-30",
     "title": "Claude AI Daily Brief &mdash; November 30, 2026 | Anthropic Expected to Reveal AI-Found Crypto Breakthrough",
     "description": "November 30, 2026: Anthropic is expected to announce an AI-discovered cryptanalytic breakthrough this week, Claude helps amateurs find a candidate dwarf planet in Rubin data, and ANT jumps pre-market despite a Queensland data center pause.",
