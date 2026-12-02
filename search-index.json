@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Claude AI Daily Brief &mdash; December 2, 2026 | Claude Lands on Apple Watch as Congress Seeks a Crypto Briefing",
+    "description": "December 2, 2026: Claude arrives on Apple Watch with voice chats on every plan, House Democrats seek a classified briefing on Anthropic's post-quantum crypto research, and Sonnet 4.5 is retired on the Claude API.",
+    "url": "reports/claude-ai-daily-2026-12-02.html",
+    "headlines": [
+      "Claude Lands on Apple Watch as Congress Seeks a Crypto Briefing",
+      "Claude Lands on Apple Watch",
+      "New Projects Beta for Team and Enterprise",
+      "Sonnet 4.5 Retired, Fast Mode Leaves Opus 4.8",
+      "Claude Code 2.1.334: 235 Changes",
+      "Lawmakers Ask for a Classified Crypto Briefing",
+      "Claude Partner Network Adds Firepower",
+      "ANT Holds the Rally",
+      "Critical Infrastructure, With a Watch App"
+    ],
+    "snippet": "Claude AI Daily Brief — December 2, 2026 | Claude Lands on Apple Watch as Congress Seeks a Crypto Briefing ● Wednesday, December 2, 2026 Claude AI Daily Brief — December 2, 2026 Covering the latest from the platform · Edition #278 TL;DR — Today’s Top 3 Takeaways 1. Claude Lands on Apple Watch — Voic"
+  },
+  {
     "date": "2026-12-01",
     "title": "Claude AI Daily Brief &mdash; December 1, 2026 | Claude Finds a Theoretical Quantum Attack on Post-Quantum Crypto",
     "description": "December 1, 2026: An unreleased Claude model found a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, Amodei delays Anthropic's next model to January, and ANT jumps 16% into MSCI inclusion.",
