@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 3, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-03.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Goes On-Prem With AWS</strong> — AWS AI Factories bring Claude into customer data centers for the first time, with Nitro v7 isolation and Managed Agents on Bedrock.</p>
+        <p><strong>2. Claude Code 2.1.335 Ships</strong> — Remote MCP servers become claude.ai connectors with one command, plus tab completion, side-by-side file views and a harness audit.</p>
+        <p><strong>3. Anthropic Tip Leads to Korea Raid</strong> — A user's bomb threat in a Claude chat went to the FBI and then Korean police, who searched his home and found nothing hazardous.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-03.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 2, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-02.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-02.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. IPO Filing Shows $895B Compute Bill</strong> — Reported commitments are nearly $895B across compute and infrastructure.</p>
         <p><strong>3. Claude Code Won't Clone Games</strong> — Prompt rule blocks recreating specific existing games, even renamed.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-04.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 3, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-03.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-03.html</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Message Threads Hit API Beta</strong> — Send only new messages, cutting latency about 35% in long sessions.</p>
-        <p><strong>2. Older Claude Models Get Watermarks</strong> — Mythos 5, Opus 4.7, Opus 4.6 and Sonnet 4.6 join on Nov 3.</p>
-        <p><strong>3. CrowdStrike Guards Claude Cowork</strong> — Falcon AIDR is being built natively into Cowork for agent security.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-03.html">Read full report →</a></p>
       ]]></description>
     </item>
 
