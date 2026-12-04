@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Claude AI Daily Brief &mdash; December 4, 2026 | Anthropic Joins the Nasdaq-100",
+    "description": "December 4, 2026: Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec. 21, Anthropic says honeytokens would have stopped 93% of replayed agent sandbox escapes, and a 2,000-user study finds intentional Claude use beats heavy use.",
+    "url": "reports/claude-ai-daily-2026-12-04.html",
+    "headlines": [
+      "Anthropic Joins the Nasdaq-100",
+      "Anthropic Joins the Nasdaq-100 on Dec. 21",
+      "Honeytokens Stop 93% of Agent Sandbox Escapes",
+      "Eight Tech Giants Back Faster Post-Quantum Migration",
+      "Claude Code 2.1.336: Admin Console Gets Teeth",
+      "Opus 5.5 Tops Berkeley's FrontierCS 2",
+      "Intentional Use Beats Heavy Use",
+      "Index Buying vs. the Lockup",
+      "Containment Beats Obedience"
+    ],
+    "snippet": "Claude AI Daily Brief — December 4, 2026 | Anthropic Joins the Nasdaq-100 ● Friday, December 4, 2026 Claude AI Daily Brief — December 4, 2026 Covering the latest from the platform · Edition #280 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Joins the Nasdaq-100 — Nasdaq confirmed ANT enters the index"
+  },
+  {
     "date": "2026-12-03",
     "title": "Claude AI Daily Brief &mdash; December 3, 2026 | Claude Goes On-Prem With AWS AI Factories",
     "description": "December 3, 2026: AWS brings Claude into customer data centers for the first time via AI Factories, Claude Code 2.1.335 adds web connectors and a harness audit, and an FBI tip from Anthropic leads to a police raid in South Korea.",
