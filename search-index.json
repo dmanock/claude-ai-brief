@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Claude AI Daily Brief &mdash; December 5, 2026 | Anthropic Opens Its Loss Curve",
+    "description": "December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.",
+    "url": "reports/claude-ai-daily-2026-12-05.html",
+    "headlines": [
+      "Anthropic Opens Its Loss Curve",
+      "Most 2026 Claude Models Trained Under 1e26 FLOPs",
+      "An Applied Frontier AI Lab for India",
+      "What Claude Users Asked on Election Day",
+      "Claude Code 2.1.337: Plugins From Git",
+      "Claude Gets an Official Terraform Provider",
+      "Simple Agentic Review Beats Fuzzing",
+      "FT: Lab Security Short of Nation-State Bar",
+      "EU Readies Formal AI Act Proceedings",
+      "NSA Reportedly Asks Labs to Rein In Crypto Research",
+      "Data Centre Deals Hit Speed Bumps",
+      "FLOPs Are the Wrong Ruler",
+      "Open Books, Locked Doors"
+    ],
+    "snippet": "Claude AI Daily Brief — December 5, 2026 | Anthropic Opens Its Loss Curve ● Saturday, December 5, 2026 Claude AI Daily Brief — December 5, 2026 Covering the latest from the platform · Edition #281 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Opens Its Loss Curve — Jared Kaplan published Anthropic's "
+  },
+  {
     "date": "2026-12-04",
     "title": "Claude AI Daily Brief &mdash; December 4, 2026 | Anthropic Joins the Nasdaq-100",
     "description": "December 4, 2026: Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec. 21, Anthropic says honeytokens would have stopped 93% of replayed agent sandbox escapes, and a 2,000-user study finds intentional Claude use beats heavy use.",

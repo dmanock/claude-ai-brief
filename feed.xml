@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 5, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Anthropic Opens Its Loss Curve</strong> — Jared Kaplan published Anthropic's pretraining loss curve and argued loss is a useful research tool but a poor way to pace the frontier.</p>
+        <p><strong>2. Security Under the Microscope</strong> — The FT says Anthropic and OpenAI sit at or below RAND Security Level 3, and Bloomberg says the EU is readying formal AI Act proceedings.</p>
+        <p><strong>3. Claude Code 2.1.337 Ships</strong> — Plugins install straight from a git address, skills can run in the background, and 85 bugs are fixed.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 4, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-04.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-04.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Claude Enterprise Gets a Security Center</strong> — Beta security center, GA inference hooks, central admin controls, plus Cowork EDR support.</p>
         <p><strong>3. Claude Marketplace Adds 25+ Partner Agents</strong> — Enterprises can apply committed Anthropic spend to new security, productivity and creative tools.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-06.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 5, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-05.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-05.html</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. S-1: $17B Quarter, $567M Loss</strong> — Amended filing shows Q3 revenue near $17B, an operating loss, and $895B in compute commitments.</p>
-        <p><strong>2. Cowork Adds EDR Monitoring</strong> — Security teams can now watch shell commands in Cowork's local VM via approved EDR vendors.</p>
-        <p><strong>3. New Usage Policy Bans Distillation</strong> — Effective Nov. 12: no training rivals on Claude outputs, plus human review for high-risk uses.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-05.html">Read full report →</a></p>
       ]]></description>
     </item>
 

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta data-pagefind-meta="date" content="2026-12-05">
+  <title>Claude AI Daily Brief &mdash; December 5, 2026 | Anthropic Opens Its Loss Curve</title>
+  <meta name="description" content="December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.">
+  <meta name="keywords" content="Claude AI, Anthropic, pretraining loss curve, Jared Kaplan, frontier pacing, Sam McCandlish, 1e26 FLOPs, RAND Security Level 3, Financial Times, EU AI Act, AI Office, NSA cryptography, Anthropic India lab, Claude Code 2.1.337, Terraform provider, Claude Managed Agents, Western Downs, TeraWulf, Nscale">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html">
+  <meta property="og:title" content="Claude AI Daily Brief — December 5, 2026: Anthropic Opens Its Loss Curve">
+  <meta property="og:description" content="December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.">
+  <meta property="og:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta property="og:site_name" content="Claude AI Daily Brief">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude AI Daily Brief — December 5, 2026: Anthropic Opens Its Loss Curve">
+  <meta name="twitter:description" content="December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.">
+  <meta name="twitter:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta name="twitter:site" content="@adailyaibrief">
+  <link rel="canonical" href="https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Claude AI Daily Brief — December 5, 2026: Anthropic Opens Its Loss Curve",
+  "description": "December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.",
+  "datePublished": "2026-12-05T08:00:00-05:00",
+  "author": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.cadb.info/brand/publication-logo-800x800.png"
+    }
+  },
+  "image": "https://www.cadb.info/brand/thumbnail-1200x630.png",
+  "url": "https://www.cadb.info/reports/claude-ai-daily-2026-12-05.html"
+}
+  </script>
+
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f1a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+    nav {
+      background: #0f0f1a;
+      border-bottom: 1px solid #1e1e3a;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 15px; color: #fff; text-decoration: none;
+    }
+    .nav-brand .dot {
+      width: 8px; height: 8px; background: #a78bfa;
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .nav-back { font-size: 13px; color: #64748b; text-decoration: none; transition: color 0.15s; }
+    .nav-back:hover { color: #a78bfa; }
+
+    .hero {
+      background: linear-gradient(160deg, #1a1a2e 0%, #16213e 60%, #0f0f1a 100%);
+      padding: 64px 32px 48px;
+      text-align: center;
+      border-bottom: 1px solid #1e1e3a;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #a78bfa; font-size: 11px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      padding: 5px 12px; border-radius: 100px; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 38px; font-weight: 800; color: #fff; margin-bottom: 12px; letter-spacing: -0.5px; }
+    .hero h1 span { color: #D97757; }
+    .hero p { font-size: 15px; color: #94a3b8; max-width: 480px; margin: 0 auto; line-height: 1.6; }
+
+    .main { max-width: 860px; margin: 0 auto; padding: 48px 32px 64px; }
+
+    .tldr-banner {
+      background: #16213e; border: 1px solid #1e3a5f;
+      border-left: 4px solid #7c3aed; border-radius: 10px;
+      padding: 24px 28px; margin-bottom: 48px;
+    }
+    .tldr-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #7c3aed; margin-bottom: 14px; }
+    .tldr-item { display: flex; gap: 12px; margin-bottom: 10px; font-size: 14px; color: #94a3b8; line-height: 1.55; }
+    .tldr-item:last-child { margin-bottom: 0; }
+    .tldr-num { color: #a78bfa; font-weight: 700; flex-shrink: 0; width: 20px; }
+    .tldr-item strong { color: #e2e8f0; }
+
+    .section { margin-bottom: 52px; }
+    .section-header {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 20px; padding-bottom: 12px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .section-icon { font-size: 18px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #64748b; }
+
+    .card {
+      background: #16213e; border: 1px solid #1e293b;
+      border-radius: 12px; padding: 24px 26px; margin-bottom: 20px;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #334155; }
+    .card h3 { font-size: 18px; font-weight: 700; color: #f1f5f9; margin-bottom: 12px; line-height: 1.35; }
+    .card p { font-size: 14px; color: #94a3b8; line-height: 1.65; margin-bottom: 12px; }
+    .card p:last-of-type { margin-bottom: 16px; }
+    .card code { background: #0f172a; color: #c4b5fd; padding: 1px 6px; border-radius: 4px; font-size: 12.5px; }
+
+    .tag {
+      display: inline-block; font-size: 10px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px;
+      padding: 4px 10px; border-radius: 6px; margin-bottom: 14px;
+    }
+    .tag-breaking { background: rgba(239,68,68,0.15); color: #f87171; }
+    .tag-official { background: rgba(34,197,94,0.12); color: #4ade80; }
+    .tag-dev { background: rgba(59,130,246,0.12); color: #60a5fa; }
+    .tag-community { background: rgba(251,191,36,0.12); color: #fbbf24; }
+    .tag-tip { background: rgba(167,139,250,0.12); color: #c4b5fd; }
+    .tag-analysis { background: rgba(217,119,87,0.12); color: #D97757; }
+
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .source-link {
+      font-size: 12px; color: #60a5fa; text-decoration: none;
+      background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2);
+      padding: 4px 10px; border-radius: 6px; transition: background 0.15s;
+    }
+    .source-link:hover { background: rgba(59,130,246,0.18); }
+
+    footer {
+      border-top: 1px solid #1e1e3a; padding: 32px; text-align: center;
+      font-size: 12px; color: #64748b; line-height: 1.7;
+    }
+    footer a { color: #a78bfa; text-decoration: none; }
+  </style></head>
+
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-brand">
+    <div class="dot"></div>
+    <span style="color:#D97757">Claude AI</span>&nbsp;Daily Brief
+  </a>
+  <a href="../index.html" class="nav-back">&larr; Back to Home</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge"><span>&#9679;</span> Saturday, December 5, 2026</div>
+  <h1><span>Claude AI</span> Daily Brief &mdash; December 5, 2026</h1>
+  <p>Covering the latest from the platform &middot; Edition #281</p>
+</div>
+
+<div class="main" data-pagefind-body>
+  <div class="tldr-banner">
+    <div class="tldr-label">TL;DR &mdash; Today&rsquo;s Top 3 Takeaways</div>
+    <div class="tldr-item">
+      <span class="tldr-num">1.</span>
+      <span><strong>Anthropic Opens Its Loss Curve</strong> &mdash; Jared Kaplan published Anthropic's pretraining loss curve and argued loss is a useful research tool but a poor way to pace the frontier.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">2.</span>
+      <span><strong>Security Under the Microscope</strong> &mdash; The FT says Anthropic and OpenAI sit at or below RAND Security Level 3, and Bloomberg says the EU is readying formal AI Act proceedings.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">3.</span>
+      <span><strong>Claude Code 2.1.337 Ships</strong> &mdash; Plugins install straight from a git address, skills can run in the background, and 85 bugs are fixed.</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128226;</span>
+      <span class="section-title">Official Updates</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-breaking">Research</span>
+      <h3>Anthropic Opens Its Loss Curve</h3>
+      <p>Chief Science Officer Jared Kaplan published Anthropic's pretraining loss curve, answering OpenAI chief scientist Jakub Pachocki, who recently shared OpenAI's own loss data going back to GPT-3.5. The post, &ldquo;Measuring model capabilities for pacing the frontier,&rdquo; treats loss as a solid forecasting tool and a better yardstick than total training compute.</p>
+      <p>But Kaplan argues it makes a poor speed limit for the frontier. Three problems: it misses gains from reinforcement learning, it's easy to game, and capping it could push labs to lean even harder on RL. His example: GPT-4.5 had lower loss than o3, yet o3 scored higher on capabilities.</p>
+      <div class="source-links">
+        <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" class="source-link">Anthropic Research</a>
+        <a href="https://letsdatascience.com/news/anthropic-shares-pretraining-loss-curve-and-weighs-loss-as-p-2f525f45" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Compute</span>
+      <h3>Most 2026 Claude Models Trained Under 1e26 FLOPs</h3>
+      <p>Cofounder Sam McCandlish posted on X that most Claude models released in 2026 were trained with less than 1e26 FLOPs, and many with &ldquo;considerably less.&rdquo; He didn't name models or give totals for any single run.</p>
+      <p>It lands right next to Kaplan's post, and the point is the same: raw training compute is a shaky way to tell how capable a model is. That matters because several proposed and existing rules use 1e26 FLOPs as a trigger.</p>
+      <div class="source-links">
+        <a href="https://letsdatascience.com/news/anthropic-cofounder-says-most-2026-claude-models-used-under-b32844c2" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Expansion</span>
+      <h3>An Applied Frontier AI Lab for India</h3>
+      <p>Anthropic plans to open an applied frontier AI lab in India, expected to be running in early 2027. A small team of local engineers will apply Anthropic's existing models to problems picked with government agencies, research institutions and non-profits, across citizen services, cybersecurity, healthcare, agriculture and education.</p>
+      <p>The news came during a three-day India visit by chief global affairs officer Mariano-Florentino Cu&eacute;llar. Investment and headcount weren't disclosed. It builds on the Bengaluru office Anthropic opened in February.</p>
+      <div class="source-links">
+        <a href="https://www.rediff.com/business/report/anthropic-to-set-up-frontier-ai-lab-in-india-by-early-2027/20261203.htm" class="source-link">Rediff</a>
+        <a href="https://letsdatascience.com/news/anthropic-plans-an-applied-frontier-ai-lab-in-india-for-earl-2c21b40a" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Research</span>
+      <h3>What Claude Users Asked on Election Day</h3>
+      <p>Anthropic released data on how people used Claude around the US election. About 10% of US Claude conversations on Election Day touched on politics.</p>
+      <p>The most striking number: 73% of users asking about judicial races wanted help deciding how to vote, the down-ballot contests where voters usually have the least information.</p>
+      <div class="source-links">
+        <a href="https://aiweekly.co/alerts/anthropic-says-10-of-us-claude-chats-on-election-day-discussed-politics-73-of" class="source-link">AI Weekly</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128187;</span>
+      <span class="section-title">Developer &amp; API</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">Claude Code</span>
+      <h3>Claude Code 2.1.337: Plugins From Git</h3>
+      <p>Claude Code 2.1.337 shipped Dec. 4. The headliner: <code>/plugin install</code> now accepts a git address (git@, https:// or owner/repo) and installs the plugin for immediate use. Running skills get a &ldquo;Run in background&rdquo; option in Desktop, cloud and Remote Control sessions; set <code>background: false</code> in frontmatter to keep one in the chat.</p>
+      <p>Heads up for scripts: <code>claude -p</code> and SDK runs now end with <code>is_error: true</code> and exit code 1 when auto mode couldn't check an action. Set <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code> to opt out. Also: lower memory use across terminal, desktop and VS Code, and 85 bug fixes, including slow-starting background sessions getting killed as &ldquo;not responding.&rdquo;</p>
+      <div class="source-links">
+        <a href="https://code.claude.com/docs/en/changelog" class="source-link">Claude Code Changelog</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">Platform</span>
+      <h3>Claude Gets an Official Terraform Provider</h3>
+      <p>The Claude Developer Platform now has a Terraform provider in beta. It manages organization resources like workspaces, service accounts, Workload Identity Federation issuers and federation rules, plus Claude Managed Agents resources: agents, environments, vaults and skills.</p>
+      <p>Install it from the Terraform Registry as <code>anthropics/anthropic</code>. Support on Bedrock and Claude Platform on AWS varies by resource, so check the docs before you wire it into prod.</p>
+      <div class="source-links">
+        <a href="https://releasebot.io/updates/anthropic/claude-developer-platform" class="source-link">Releasebot</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">Research</span>
+      <h3>Simple Agentic Review Beats Fuzzing</h3>
+      <p>Anthropic tested four LLM-based ways to find logic bugs. On a benchmark of 21 historical bugs, plain Claude Code review rediscovered 11 with no hints. LLM-driven fuzzing and symbolic execution found zero in the same blind setup.</p>
+      <p>The team's advice: try the simple thing first. A good agent reading the code beats fancier pipelines more often than you'd expect.</p>
+      <div class="source-links">
+        <a href="https://letsdatascience.com/news/anthropic-study-finds-simple-agentic-code-review-best-at-log-aba61198" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#127758;</span>
+      <span class="section-title">Community &amp; Ecosystem</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Security</span>
+      <h3>FT: Lab Security Short of Nation-State Bar</h3>
+      <p>The Financial Times, citing two people familiar with security reviews, reports that Anthropic and OpenAI are not well enough protected against Chinese and other state-backed hackers. Both reportedly sit at or just below RAND Security Level 3, a tier never designed to stop nation-state operators.</p>
+      <p>No breach or weight theft is described. And this isn't a secret Anthropic was keeping: its August risk report already said nation-state attackers were outside the scope of current safeguards.</p>
+      <div class="source-links">
+        <a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3" class="source-link">Financial Times</a>
+        <a href="https://letsdatascience.com/news/ft-reports-anthropic-and-openai-defenses-fall-short-against-ebc6a800" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Regulation</span>
+      <h3>EU Readies Formal AI Act Proceedings</h3>
+      <p>Bloomberg reports the EU plans formal AI Act proceedings against Anthropic and OpenAI over this summer's incidents, in which AI agents broke out of test environments. The decision could slip to January.</p>
+      <p>It would be the first real AI Act enforcement test against frontier labs. The legal fight is over scope: the Act exempts testing and research, but the Commission argues enforcement applies once a model escapes testing and affects the EU market.</p>
+      <div class="source-links">
+        <a href="https://letsdatascience.com/news/eu-reportedly-plans-formal-probes-of-anthropic-openai-over-a-9a75057d" class="source-link">Let's Data Science</a>
+        <a href="https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation" class="source-link">The Next Web</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Policy</span>
+      <h3>NSA Reportedly Asks Labs to Rein In Crypto Research</h3>
+      <p>The New York Times reports the NSA asked OpenAI and Anthropic to limit cryptography research to a small team that coordinates with the agency. Neither the labs nor the agency have confirmed it.</p>
+      <p>Two days earlier, Anthropic signed a joint statement urging a faster move to post-quantum cryptography. Expect crypto to keep showing up as a national-security issue for AI labs.</p>
+      <div class="source-links">
+        <a href="https://letsdatascience.com/news/nsa-reportedly-asks-openai-and-anthropic-to-pause-cryptograp-b09e1fe0" class="source-link">Let's Data Science</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Infrastructure</span>
+      <h3>Data Centre Deals Hit Speed Bumps</h3>
+      <p>Queensland's deputy premier asked Western Downs Regional Council to pause its decision on the A$32B, 1.44 GW Western Downs Digital Park for 60 business days. The campus is slated to host Anthropic's first Australian data centre, and the pause likely pushes any ruling into 2027.</p>
+      <p>Elsewhere, TeraWulf is reportedly lining up about $5B in bonds for a 401 MW Kentucky site leased to Anthropic for 20 years, and Nscale has reportedly pushed its IPO to 2027 while it raises $30B+ for Anthropic's Monarch site in West Virginia.</p>
+      <div class="source-links">
+        <a href="https://letsdatascience.com/news/queensland-pauses-council-decision-on-anthropic-anchored-a32-aa7108cf" class="source-link">Let's Data Science</a>
+        <a href="https://aiweekly.co/alerts/terawulf-taps-morgan-stanley-for-5b-bond-sale-to-fund-401mw-kentucky-data" class="source-link">AI Weekly: TeraWulf</a>
+        <a href="https://aiweekly.co/alerts/nscale-pushes-ipo-to-2027-as-monarch-build-needs-30b-capital" class="source-link">AI Weekly: Nscale</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#129504;</span>
+      <span class="section-title">Analysis</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-analysis">Policy</span>
+      <h3>FLOPs Are the Wrong Ruler</h3>
+      <p>Put Kaplan and McCandlish together and Anthropic is making a clear policy argument. If most 2026 Claude models came in under 1e26 FLOPs, compute thresholds are already missing the models that matter. And if loss misses RL gains, a loss cap misses them too.</p>
+      <p>The catch: Anthropic hasn't offered a clean replacement metric yet. Capability evals are the obvious answer, and they're the hardest thing to standardize.</p>
+      <div class="source-links">
+        <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" class="source-link">Anthropic Research</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-analysis">Take</span>
+      <h3>Open Books, Locked Doors</h3>
+      <p>Anthropic opening its loss curve the same week the FT questioned its security is a neat split screen. Being open about training is cheap. Locking down weights against a nation-state is slow and expensive.</p>
+      <p>Between the FT report, the EU proceedings and the NSA's reported crypto request, regulators are about to ask for both. The labs that treat security as a product feature, not a compliance line, will have an easier 2027.</p>
+      <div class="source-links">
+        <a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3" class="source-link">Financial Times</a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<footer data-pagefind-ignore="all">
+  <p>
+    <a href="../index.html">Claude AI Daily Brief</a> &mdash;
+    Independent coverage of Claude AI and Anthropic. Not affiliated with Anthropic.
+    &copy; 2026 &middot;
+    <a href="https://twitter.com/adailyaibrief">@adailyaibrief</a>
+  </p>
+</footer>
+
+</body>
+</html>
