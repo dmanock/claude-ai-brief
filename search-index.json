@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Claude AI Daily Brief &mdash; December 6, 2026 | Labs Find Cracks in Internet Crypto",
+    "description": "December 6, 2026: Anthropic and OpenAI say their models found long-standing weaknesses in internet cryptography and pull their own post-quantum migration into H1 2027, Anthropic consults clergy on Claude's values, and a UK committee presses for the unredacted METR report.",
+    "url": "reports/claude-ai-daily-2026-12-06.html",
+    "headlines": [
+      "Labs Find Cracks in Internet Crypto",
+      "Anthropic Talks Values With Clergy",
+      "Claude on the Web Gets a New Look",
+      "Inference Hooks Get File Checks",
+      "Weekend Catch-Up: A Busy Week in Claude Code",
+      "UK MPs Want the Full METR Report",
+      "Crypto Markets Flinch",
+      "Markets Cool on Opus 6",
+      "Finding Flaws Is a Capability",
+      "Transparency on Their Terms"
+    ],
+    "snippet": "Claude AI Daily Brief — December 6, 2026 | Labs Find Cracks in Internet Crypto ● Sunday, December 6, 2026 Claude AI Daily Brief — December 6, 2026 Covering the latest from the platform · Edition #282 TL;DR — Today’s Top 3 Takeaways 1. Labs Find Cracks in Internet Crypto — Anthropic and OpenAI say th"
+  },
+  {
     "date": "2026-12-05",
     "title": "Claude AI Daily Brief &mdash; December 5, 2026 | Anthropic Opens Its Loss Curve",
     "description": "December 5, 2026: Anthropic publishes its pretraining loss curve and argues loss is a poor frontier speed limit, the FT says its security sits at or below RAND SL3 as the EU readies AI Act proceedings, and Claude Code 2.1.337 installs plugins straight from git.",
