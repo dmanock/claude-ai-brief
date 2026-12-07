@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 7, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-07.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Tests an Auto Model Router</strong> — Select Claude Enterprise orgs can let Claude pick Opus, Sonnet or Haiku 5.5 from the first message of a chat, in private beta and at no extra cost.</p>
+        <p><strong>2. Amodei: Any Pause Must Include China</strong> — Anthropic's CEO says a pause is only justified if it's global and verifiable, and ANT shares slipped about 3% premarket.</p>
+        <p><strong>3. Claude Dispatch Starts Shutting Down</strong> — The staged retirement begins today: a banner, 7 days until it switches off, and 30 days to copy or download your work.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-07.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 6, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-06.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-06.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Extension Flaw Hit Claude Dispatch</strong> — A malicious browser extension could send Dispatch instructions to Claude Desktop.</p>
         <p><strong>3. Claude Code 2.1.319 Runs MCP Tasks in Background</strong> — Plus a new permission setting that denies instead of prompting.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-08.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 7, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-07.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-07.html</guid>
-      <pubDate>Sat, 07 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Anthropic's IPO Filing Is Public</strong> — S-1 is on file, Nasdaq ticker ANT, and H1 revenue hit about $16.3B.</p>
-        <p><strong>2. Claude Code Loosens Its Game-Cloning Rule</strong> — Name a game to describe mechanics and Claude builds an original one in that genre.</p>
-        <p><strong>3. Console Adds IP Allowlist, Admin API Sign-Out</strong> — Lock the Console to up to 1,000 IP ranges and boot Enterprise members remotely (both beta).</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-07.html">Read full report →</a></p>
       ]]></description>
     </item>
 

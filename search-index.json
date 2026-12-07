@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Claude AI Daily Brief &mdash; December 7, 2026 | Claude Tests an Auto Model Router",
+    "description": "December 7, 2026: Anthropic tests an Auto model router for Claude Enterprise, Amodei says an AI pause only works if it's global and includes China as ANT shares slip, and Claude Dispatch begins its staged shutdown.",
+    "url": "reports/claude-ai-daily-2026-12-07.html",
+    "headlines": [
+      "Claude Tests an Auto Model Router",
+      "Claude Dispatch Starts Shutting Down",
+      "Claude Investigates a Service Issue",
+      "Claude Exam Updates Take Effect Today",
+      "Quiet Weekend in Claude Code",
+      "Clay Institute Weighs In on the Riemann Proof",
+      "Insider Used Claude Code to Copy a Startup",
+      "Labs Agree to External Safety Auditors",
+      "An Anthropic Backer Calls for a Training Halt",
+      "Amodei: Any Pause Must Include China",
+      "Opus 5.6: Still Just Rumors",
+      "Safety on Sunday, Margins on Monday"
+    ],
+    "snippet": "Claude AI Daily Brief — December 7, 2026 | Claude Tests an Auto Model Router ● Monday, December 7, 2026 Claude AI Daily Brief — December 7, 2026 Covering the latest from the platform · Edition #283 TL;DR — Today’s Top 3 Takeaways 1. Claude Tests an Auto Model Router — Select Claude Enterprise orgs c"
+  },
+  {
     "date": "2026-12-06",
     "title": "Claude AI Daily Brief &mdash; December 6, 2026 | Labs Find Cracks in Internet Crypto",
     "description": "December 6, 2026: Anthropic and OpenAI say their models found long-standing weaknesses in internet cryptography and pull their own post-quantum migration into H1 2027, Anthropic consults clergy on Claude's values, and a UK committee presses for the unredacted METR report.",
