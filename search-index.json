@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Claude AI Daily Brief &mdash; December 8, 2026 | Sonnet 4.6 Leaves the Claude Model Picker",
+    "description": "December 8, 2026: Sonnet 4.6 leaves the Claude app model picker, five states ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes, and an Anthropic mathematician claims the abc conjecture over number fields with heavy help from Claude.",
+    "url": "reports/claude-ai-daily-2026-12-08.html",
+    "headlines": [
+      "Sonnet 4.6 Leaves the Claude Model Picker",
+      "Monday's Outage Is Resolved",
+      "Claude Usage Credits Now Expire",
+      "Claude Code 2.1.339: Haiku 5.5 on the Clouds",
+      "Claude Helps Claim the abc Conjecture",
+      "Five States Ask to Delay Anthropic's Index Debut",
+      "ANT's December Gauntlet",
+      "A Claim Is Not a Proof"
+    ],
+    "snippet": "Claude AI Daily Brief — December 8, 2026 | Sonnet 4.6 Leaves the Claude Model Picker ● Tuesday, December 8, 2026 Claude AI Daily Brief — December 8, 2026 Covering the latest from the platform · Edition #284 TL;DR — Today’s Top 3 Takeaways 1. Sonnet 4.6 Leaves the Claude Model Picker — Free, Pro, Max"
+  },
+  {
     "date": "2026-12-07",
     "title": "Claude AI Daily Brief &mdash; December 7, 2026 | Claude Tests an Auto Model Router",
     "description": "December 7, 2026: Anthropic tests an Auto model router for Claude Enterprise, Amodei says an AI pause only works if it's global and includes China as ANT shares slip, and Claude Dispatch begins its staged shutdown.",
