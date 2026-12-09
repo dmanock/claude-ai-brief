@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Claude AI Daily Brief &mdash; December 9, 2026 | Claude Is Now Barred From Breaking Encryption",
+    "description": "December 9, 2026: Anthropic bans using Claude to find new ways to break widely used cryptography, Claude finds a dwarf planet candidate in public telescope data, and QuickBooks in Claude goes generally available.",
+    "url": "reports/claude-ai-daily-2026-12-09.html",
+    "headlines": [
+      "Claude Is Now Barred From Breaking Encryption",
+      "Claude Finds a Dwarf Planet Candidate",
+      "QuickBooks Lands in Claude",
+      "Claude Code 2.1.340: Admins Can Lock Effort",
+      "Bloomsbury Gets Its First Settlement Check",
+      "Threats Made to Claude Reach the Police",
+      "UK AISI: Claude Out-Fundraised the Pros",
+      "Microsoft Wants the Line Written Into Law",
+      "One Model, Two Headlines"
+    ],
+    "snippet": "Claude AI Daily Brief — December 9, 2026 | Claude Is Now Barred From Breaking Encryption ● Wednesday, December 9, 2026 Claude AI Daily Brief — December 9, 2026 Covering the latest from the platform · Edition #285 TL;DR — Today’s Top 3 Takeaways 1. Claude Is Now Barred From Breaking Encryption — A Us"
+  },
+  {
     "date": "2026-12-08",
     "title": "Claude AI Daily Brief &mdash; December 8, 2026 | Sonnet 4.6 Leaves the Claude Model Picker",
     "description": "December 8, 2026: Sonnet 4.6 leaves the Claude app model picker, five states ask Nasdaq and FTSE Russell to delay adding Anthropic to their indexes, and an Anthropic mathematician claims the abc conjecture over number fields with heavy help from Claude.",
