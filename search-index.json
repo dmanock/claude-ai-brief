@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Claude AI Daily Brief &mdash; December 10, 2026 | Claude Launches Explore for Shared Artifacts",
+    "description": "December 10, 2026: Claude launches Explore, a beta page for finding and remixing shared artifacts, Security Center goes GA alongside CMEK and an IP allowlist API, and Dario Amodei welcomes California bills that could let the state block model releases.",
+    "url": "reports/claude-ai-daily-2026-12-10.html",
+    "headlines": [
+      "Claude Launches Explore for Shared Artifacts",
+      "Security Center Goes GA, Plus CMEK and an IP Allowlist API",
+      "Claude Tag in Slack Is Now GA",
+      "Microsoft 365 Write Tools Turning On by Default",
+      "Async Tools Keep Claude Working",
+      "Claude Code 2.1.341 Locks Down Saved Logins",
+      "Amodei Welcomes California AI Bills",
+      "Crypto Ban Fallout Keeps Rolling",
+      "Wall Street Piles In Before the Unlock",
+      "Trust Is the Product"
+    ],
+    "snippet": "Claude AI Daily Brief — December 10, 2026 | Claude Launches Explore for Shared Artifacts ● Thursday, December 10, 2026 Claude AI Daily Brief — December 10, 2026 Covering the latest from the platform · Edition #286 TL;DR — Today’s Top 3 Takeaways 1. Claude Launches Explore for Shared Artifacts — A ne"
+  },
+  {
     "date": "2026-12-09",
     "title": "Claude AI Daily Brief &mdash; December 9, 2026 | Claude Is Now Barred From Breaking Encryption",
     "description": "December 9, 2026: Anthropic bans using Claude to find new ways to break widely used cryptography, Claude finds a dwarf planet candidate in public telescope data, and QuickBooks in Claude goes generally available.",
