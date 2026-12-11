@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 11, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-11.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Anthropic Raises Its AI Risk Ratings, Citing Model 7</strong> — Misalignment risk moves to "low" from "very low" and automated AI R&D to "uncertain," with next-model pretraining pushed to January.</p>
+        <p><strong>2. Claude Duet Leaves Research Preview</strong> — The proactive agent that watches your email and calendar and starts tasks on its own is now open to Pro, Max, Ultra and Team, no waitlist.</p>
+        <p><strong>3. Claude Code 2.1.345 Adds Resumable Workflows</strong> — Press p in /workflows to pick up a failed run, plus Vertex and Entra ID sign-in for enterprise orgs.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-11.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 10, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-10.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-10.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. New Region Rules Take Effect</strong> — Using Claude from mainland China, Hong Kong or Macau is now restricted, with ID checks for flagged accounts.</p>
         <p><strong>3. S-1 Spells Out the Compute Bill</strong> — About $10B in new Microsoft and Google cloud commitments, and a $34.9B Lambda deal could be cancelled.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-12.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 11, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-11.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Claude Moves Into the Office</strong> — Meetings, Sheets and Whiteboards hit beta, and Claude Data rolls out to paid plans.</p>
-        <p><strong>2. Anthropic Starts Its IPO Roadshow</strong> — 825M shares at $70-$78 each, listing on Nasdaq as ANT.</p>
-        <p><strong>3. Claude Code Makes Fable 5.2 Default</strong> — v2.1.321 also patches an MCP OAuth token leak and sandbox gaps.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-11.html">Read full report →</a></p>
       ]]></description>
     </item>
 

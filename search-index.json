@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Claude AI Daily Brief &mdash; December 11, 2026 | Anthropic Raises Its AI Risk Ratings, Citing Model 7",
+    "description": "December 11, 2026: Anthropic raises its misalignment and automated AI R&amp;D risk ratings, citing its unreleased Model 7, Claude Duet leaves research preview with no waitlist, and Claude Code 2.1.345 adds resumable workflows and enterprise sign-in.",
+    "url": "reports/claude-ai-daily-2026-12-11.html",
+    "headlines": [
+      "Anthropic Raises Its AI Risk Ratings",
+      "Citing Model 7",
+      "Anthropic Raises Its AI Risk Ratings, Citing Model 7",
+      "Claude Duet Leaves Research Preview",
+      "Accept Artifact Invites With Your Existing Account",
+      "Claude Code 2.1.345 Adds Resumable Workflows",
+      "Fast Mode Errors Hit Top Models for 28 Minutes",
+      "Safety Researchers Push Back on the Update",
+      "Explore Lands in the Business Press",
+      "Index Week Meets a Risk Report",
+      "Shipping Agents, Slowing Models"
+    ],
+    "snippet": "Claude AI Daily Brief — December 11, 2026 | Anthropic Raises Its AI Risk Ratings, Citing Model 7 ● Friday, December 11, 2026 Claude AI Daily Brief — December 11, 2026 Covering the latest from the platform · Edition #287 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Raises Its AI Risk Ratings, Citing "
+  },
+  {
     "date": "2026-12-10",
     "title": "Claude AI Daily Brief &mdash; December 10, 2026 | Claude Launches Explore for Shared Artifacts",
     "description": "December 10, 2026: Claude launches Explore, a beta page for finding and remixing shared artifacts, Security Center goes GA alongside CMEK and an IP allowlist API, and Dario Amodei welcomes California bills that could let the state block model releases.",
