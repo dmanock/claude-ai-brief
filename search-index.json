@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Claude AI Daily Brief &mdash; December 12, 2026 | Anthropic Locks In Its Nasdaq-100 Debut",
+    "description": "December 12, 2026: Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec. 21 alongside GM and Hilton as CoreWeave exits, Dispatch in Claude Cowork is retired in favor of Cowork in the cloud, and Claude Code 2.1.346 lets sandboxed commands create git repos.",
+    "url": "reports/claude-ai-daily-2026-12-12.html",
+    "headlines": [
+      "Anthropic Locks In Its Nasdaq-100 Debut",
+      "Dispatch in Claude Cowork Is Retired",
+      "Status Page Uptime Now Counts Successful Requests",
+      "Compliance API Can Now Delete Projects and Files",
+      "Claude Code 2.1.346 Opens Up the Sandbox",
+      "Moving Off Dispatch? Check Your Scheduled Tasks",
+      "Amodei Says He Asks Claude for Advice on Company Calls",
+      "Catch-Up: Amodei Is TIME's 2026 Person of the Year",
+      "Cloud First, Phone Second"
+    ],
+    "snippet": "Claude AI Daily Brief — December 12, 2026 | Anthropic Locks In Its Nasdaq-100 Debut ● Saturday, December 12, 2026 Claude AI Daily Brief — December 12, 2026 Covering the latest from the platform · Edition #288 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Locks In Its Nasdaq-100 Debut — Nasdaq confirm"
+  },
+  {
     "date": "2026-12-11",
     "title": "Claude AI Daily Brief &mdash; December 11, 2026 | Anthropic Raises Its AI Risk Ratings, Citing Model 7",
     "description": "December 11, 2026: Anthropic raises its misalignment and automated AI R&amp;D risk ratings, citing its unreleased Model 7, Claude Duet leaves research preview with no waitlist, and Claude Code 2.1.345 adds resumable workflows and enterprise sign-in.",
