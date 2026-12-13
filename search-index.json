@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Claude AI Daily Brief &mdash; December 13, 2026 | Claude Tip Leads to Arrest in Synagogue Threat",
+    "description": "December 13, 2026: A Claude conversation reported to the FBI leads to an arrest over a San Antonio synagogue threat, Dario Amodei's full 60 Minutes interview airs tonight, and IPO filings put Anthropic's inference margin at 85% as $200 plans draw scrutiny.",
+    "url": "reports/claude-ai-daily-2026-12-13.html",
+    "headlines": [
+      "Claude Tip Leads to Arrest in Synagogue Threat",
+      "Claude Tip Leads to Arrest in San Antonio Synagogue Threat",
+      "Next Author Settlement Payments Go Out This Week",
+      "A Quiet Weekend on the Status Page",
+      "Failed Turns Now Show as Errors in Your Traces",
+      "Catch-Up: Rivals Build an Agent Standard on MCP, Without Anthropic",
+      "Amodei&rsquo;s Full 60 Minutes Interview Airs Tonight",
+      "Catch-Up: Tom Brown Gifts a Share to Nearly 20M Kids",
+      "What a $200 Claude Plan Really Costs Anthropic",
+      "GPT-6.3 Astra Puts Price Pressure on Fable",
+      "The Week Ahead for ANT",
+      "Trust Cuts Both Ways"
+    ],
+    "snippet": "Claude AI Daily Brief — December 13, 2026 | Claude Tip Leads to Arrest in Synagogue Threat ● Sunday, December 13, 2026 Claude AI Daily Brief — December 13, 2026 Covering the latest from the platform · Edition #289 TL;DR — Today’s Top 3 Takeaways 1. Claude Tip Leads to Arrest in Synagogue Threat — An"
+  },
+  {
     "date": "2026-12-12",
     "title": "Claude AI Daily Brief &mdash; December 12, 2026 | Anthropic Locks In Its Nasdaq-100 Debut",
     "description": "December 12, 2026: Nasdaq confirms Anthropic joins the Nasdaq-100 on Dec. 21 alongside GM and Hilton as CoreWeave exits, Dispatch in Claude Cowork is retired in favor of Cowork in the cloud, and Claude Code 2.1.346 lets sandboxed commands create git repos.",

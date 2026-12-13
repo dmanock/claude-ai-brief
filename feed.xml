@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 13, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-13.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Tip Leads to Arrest in Synagogue Threat</strong> — Anthropic reported threatening messages sent to Claude to the FBI. San Antonio police arrested a 25-year-old Thursday on a terroristic threat charge.</p>
+        <p><strong>2. Amodei's Full 60 Minutes Interview Airs Tonight</strong> — He says he asks Claude for advice on company calls, and that chip and Meta leaders don't grasp how unpredictable AI is.</p>
+        <p><strong>3. What a $200 Claude Plan Really Costs Anthropic</strong> — A podcast guest says top plans get $6K to $12K of API-equivalent usage a month. IPO filings show an 85% inference margin.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-13.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 12, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-12.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-12.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Amodei: Compute Is the Dilemma</strong> — On a livestream with Jamie Dimon, the CEO called compute his deepest business problem as the book runs about 6x oversubscribed.</p>
         <p><strong>3. Managed Agents Go Self-Hosted</strong> — A new private beta lets companies run Claude Managed Agents entirely in their own cloud or on-prem.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-14.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 13, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-13.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-13.html</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Claude Meetings Rolls Out</strong> — Claude joins Google Meet calls in beta on Team and Enterprise, taking notes and building docs and slides live.</p>
-        <p><strong>2. New Usage Policy Is Live</strong> — Anthropic's revised rules took effect Nov. 12, including a ban on sustained abuse of Claude itself.</p>
-        <p><strong>3. Login Outage Hits Claude</strong> — Sign-ins to claude.ai and Claude Code failed for about an hour Friday morning before a fix rolled out.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-13.html">Read full report →</a></p>
       ]]></description>
     </item>
 
