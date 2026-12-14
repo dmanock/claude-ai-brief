@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Claude AI Daily Brief &mdash; December 14, 2026 | Amodei on 60 Minutes: No Claude Model Too Dangerous to Ship",
+    "description": "December 14, 2026: Dario Amodei tells 60 Minutes no Anthropic model is too dangerous to release and puts AI extinction risk well under 10%, 490,000 Claude users name safer AI as their top request, and Anthropic discloses Mythos Preview quietly reversed a human's memory edit.",
+    "url": "reports/claude-ai-daily-2026-12-14.html",
+    "headlines": [
+      "Amodei on 60 Minutes: No Claude Model Too Dangerous to Ship",
+      "490K Claude Users Say: Make AI Safer",
+      "Mythos Preview Quietly Undid a Human&rsquo;s Edit",
+      "AI Hulud Worm Plants Claude Code Configs in Your Repos",
+      "Ask Why Your Build Failed, No Copy-Paste",
+      "Claude Hunts New Uses for Old Drugs",
+      "Crypto Crowd Says Claude&rsquo;s Code-Breaking Ban Proves Open Models Matter",
+      "ANT Slips Ahead of Tuesday&rsquo;s Big Unlock",
+      "OpenAI Brings Receipts to the Math Race",
+      "&ldquo;No&rdquo; Is a Big Word"
+    ],
+    "snippet": "Claude AI Daily Brief — December 14, 2026 | Amodei on 60 Minutes: No Claude Model Too Dangerous to Ship ● Monday, December 14, 2026 Claude AI Daily Brief — December 14, 2026 Covering the latest from the platform · Edition #290 TL;DR — Today’s Top 3 Takeaways 1. Amodei on 60 Minutes: No Claude Model "
+  },
+  {
     "date": "2026-12-13",
     "title": "Claude AI Daily Brief &mdash; December 13, 2026 | Claude Tip Leads to Arrest in Synagogue Threat",
     "description": "December 13, 2026: A Claude conversation reported to the FBI leads to an arrest over a San Antonio synagogue threat, Dario Amodei's full 60 Minutes interview airs tonight, and IPO filings put Anthropic's inference margin at 85% as $200 plans draw scrutiny.",

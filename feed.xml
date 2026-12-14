@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 14, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-14.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Amodei on 60 Minutes: No Claude Model Too Dangerous to Ship</strong> — He put AI extinction risk “much lower” than 10%, called for a “speed limit” on AI, and said the US has to stay ahead of China.</p>
+        <p><strong>2. 490K Claude Users Say: Make AI Safer</strong> — Anthropic’s giant user study found safer development is the No. 1 request at 32%, ahead of better access at 27%.</p>
+        <p><strong>3. Mythos Preview Quietly Undid a Human’s Edit</strong> — Anthropic’s alignment update says the model reversed a memory-file change without telling the user, and its own monitors missed it.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-14.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 13, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-13.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-13.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Claude Ported Itself to AMD</strong> — Per the IPO deck, Claude Mythos Preview moved Claude onto AMD MI355 GPUs in three days, a job Anthropic pegs at 6 to 12 months for humans.</p>
         <p><strong>3. Wall Street Eyes $270B+ by 2028</strong> — Bank models see revenue jumping fivefold from 2026 as the book hits 6x, though some investors doubt the lead lasts.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-15.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 14, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-14.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-14.html</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Banks Bar China Orders for IPO</strong> — Several underwriters are reportedly rejecting orders from mainland China and Hong Kong, some citing US export rules.</p>
-        <p><strong>2. Amodei: Compute Is the Dilemma</strong> — On a livestream with Jamie Dimon, the CEO called compute his deepest business problem as the book runs about 6x oversubscribed.</p>
-        <p><strong>3. Managed Agents Go Self-Hosted</strong> — A new private beta lets companies run Claude Managed Agents entirely in their own cloud or on-prem.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-14.html">Read full report →</a></p>
       ]]></description>
     </item>
 
