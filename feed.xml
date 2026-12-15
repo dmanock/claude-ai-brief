@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 15, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-15.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Enterprise Gets an Auto Model Router</strong> — A new beta picks Haiku, Sonnet or Opus 5.5 and the effort level for each chat, billed at standard rates with no router fee.</p>
+        <p><strong>2. Ask Claude to Build Your Phone Widgets</strong> — Pro, Max and Ultra users can describe a Home Screen widget for iPhone, iPad or Android and Claude builds it, in beta.</p>
+        <p><strong>3. Claude Design Folds Into Claude</strong> — The standalone claude.ai/design site closed Monday; designs, decks and prototypes now happen in any chat.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-15.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 14, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-14.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-14.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Monday Outage Hits Sonnet 5.5 and Fable 5.2</strong> — About 75 minutes of elevated errors across claude.ai, the API, Claude Code and Cowork, the seventh incident this month.</p>
         <p><strong>3. IPO Pricing Is Two Days Out</strong> — Anthropic prices Wednesday with the book about 6x covered and an $81B revenue run rate as of Oct. 31.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-16.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 15, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-15.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-15.html</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. IPO Prices Wednesday</strong> — Anthropic prices Nov. 18 and ANT starts trading on Nasdaq Nov. 19, with a $70 to $78 range on 825 million shares.</p>
-        <p><strong>2. Claude Ported Itself to AMD</strong> — Per the IPO deck, Claude Mythos Preview moved Claude onto AMD MI355 GPUs in three days, a job Anthropic pegs at 6 to 12 months for humans.</p>
-        <p><strong>3. Wall Street Eyes $270B+ by 2028</strong> — Bank models see revenue jumping fivefold from 2026 as the book hits 6x, though some investors doubt the lead lasts.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-15.html">Read full report →</a></p>
       ]]></description>
     </item>
 
