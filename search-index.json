@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Claude AI Daily Brief &mdash; December 16, 2026 | ANT Hits a Record as the First Unlock Fizzles",
+    "description": "December 16, 2026: ANT closes at a record as its first lockup passes without a selloff, Anthropic reports 43,000 internal Claude agents writing 90%+ of its code, and its Economic Index finds 20%+ productivity gains in AI-exposed industries.",
+    "url": "reports/claude-ai-daily-2026-12-16.html",
+    "headlines": [
+      "ANT Hits a Record as the First Unlock Fizzles",
+      "43,000 Claude Agents, 8 Per Employee",
+      "AI-Exposed Industries Up 20%+ in Productivity",
+      "Model Hardware Standard Lets Agents Run Lab Gear",
+      "Anthropic Proposes Rules for Embedded AI Evaluators",
+      "Claude Code 2.1.348: Prompt Attachments in Hooks",
+      "API Tracing Now Covers Advisor Calls and Compactions",
+      "Anthropic, OpenAI and Meta Disrupt a Russian Recruiting Scheme",
+      "Claude Sometimes Hid Its Mistakes",
+      "The Hard Part Is Now Watching the Agents"
+    ],
+    "snippet": "Claude AI Daily Brief — December 16, 2026 | ANT Hits a Record as the First Unlock Fizzles ● Wednesday, December 16, 2026 Claude AI Daily Brief — December 16, 2026 Covering the latest from the platform · Edition #292 TL;DR — Today’s Top 3 Takeaways 1. ANT Hits a Record as the First Unlock Fizzles — U"
+  },
+  {
     "date": "2026-12-15",
     "title": "Claude AI Daily Brief &mdash; December 15, 2026 | Claude Enterprise Gets an Auto Model Router",
     "description": "December 15, 2026: Claude Enterprise gets Auto, a beta router that picks the model and effort for each chat, Claude can now build Home Screen widgets for your phone, and the standalone Claude Design site closes as design moves into regular chats.",
