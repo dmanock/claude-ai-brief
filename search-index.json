@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Claude AI Daily Brief &mdash; December 18, 2026 | Claude Agents Pitch 270 Biology Discoveries",
+    "description": "December 18, 2026: Anthropic publishes Claude Conjectures, 270 AI-proposed biology discoveries backed by up to $100M in grants; Claude Sheets, Whiteboards and Motion go GA; and 400+ mathematicians sign a letter condemning Anthropic's obfuscated Lean proofs.",
+    "url": "reports/claude-ai-daily-2026-12-18.html",
+    "headlines": [
+      "Claude Agents Pitch 270 Biology Discoveries",
+      "Claude Sheets, Whiteboards and Motion Go GA",
+      "Quick Write Brings Claude Dictation to Any App",
+      "Builders Can Now Offer Zero Data Retention",
+      "Claude Code 2.1.352 Reviews Stacked Branches",
+      "400+ Mathematicians Condemn Obfuscated Claude Proofs",
+      "Rivals Push Voice, Vision and Open Weights",
+      "Two Ways to Ship AI Science"
+    ],
+    "snippet": "Claude AI Daily Brief — December 18, 2026 | Claude Agents Pitch 270 Biology Discoveries ● Friday, December 18, 2026 Claude AI Daily Brief — December 18, 2026 Covering the latest from the platform · Edition #294 TL;DR — Today’s Top 3 Takeaways 1. Claude Agents Pitch 270 Biology Discoveries — Anthropi"
+  },
+  {
     "date": "2026-12-17",
     "title": "Claude AI Daily Brief &mdash; December 17, 2026 | Anthropic Lines Up $17B to Buy Nvidia Chips",
     "description": "December 17, 2026: Anthropic is in talks to borrow about $17 billion for Nvidia chips, Sign in with Claude launches in beta with 22 apps, and Anthropic admits some legitimate users were caught in a wave of account bans.",

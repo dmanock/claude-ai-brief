@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 18, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-18.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Agents Pitch 270 Biology Discoveries</strong> — Anthropic's new Claude Conjectures catalog comes with up to $100M in grants for scientists to test the ideas.</p>
+        <p><strong>2. Claude Sheets, Whiteboards and Motion Go GA</strong> — Three collaborative artifact types leave beta, alongside new quick write dictation that types into any desktop app.</p>
+        <p><strong>3. 400+ Mathematicians Condemn Obfuscated Claude Proofs</strong> — An open letter urges a boycott of Anthropic's Levent Alpöge over 14.5M lines of scrambled Lean code.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-18.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 17, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-17.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-17.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Linked Billing Hits Claude Platform</strong> — Third-party apps can now bill Claude usage to your org in beta, with no shared API key and Console spend caps.</p>
         <p><strong>3. Claude Code Defaults to Auto Mode in the Cloud</strong> — Version 2.1.328 starts sessions in auto mode for Opus 4.6 and Sonnet 4.6 on Bedrock, Google Cloud and Foundry.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-19.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 18, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-18.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-18.html</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Anthropic Prices Its IPO Tonight</strong> — The final price lands this evening on a $70 to $78 range, with the book reportedly about 7x covered; ANT trades Thursday.</p>
-        <p><strong>2. Mythos Ported AMD GPU Kernels in 3 Days</strong> — Anthropic told investors Claude Mythos Preview did work that used to take dozens of engineers six to 12 months.</p>
-        <p><strong>3. Bug Disclosure Window Cut to 30 Days</strong> — Anthropic shortened its coordinated disclosure window for high-severity vulnerabilities from 90 days to 30.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-18.html">Read full report →</a></p>
       ]]></description>
     </item>
 
