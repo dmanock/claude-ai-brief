@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Claude AI Daily Brief &mdash; December 19, 2026 | Claude Will Block LLM Pretraining Research",
+    "description": "December 19, 2026: Anthropic says its next Opus model will refuse LLM pretraining research, drawing a fierce developer backlash; Claude's browser agent gets saved logins and 2FA help; Claude Code 2.1.353 adds a self-hosted Agent Proxy.",
+    "url": "reports/claude-ai-daily-2026-12-19.html",
+    "headlines": [
+      "Claude Will Block LLM Pretraining Research",
+      "Claude Will Refuse to Help Build the Next LLM",
+      "Claude&rsquo;s Browser Agent Gets Saved Logins and 2FA Help",
+      "Claude Code 2.1.353 Adds a Self-Hosted Agent Proxy",
+      "MCP Tools Can Now Show Claude Images",
+      "Developers Cry Foul Over the Research Block",
+      "Box Deepens Its Claude Integration",
+      "A Speed Limit, Posted in Public"
+    ],
+    "snippet": "Claude AI Daily Brief — December 19, 2026 | Claude Will Block LLM Pretraining Research ● Saturday, December 19, 2026 Claude AI Daily Brief — December 19, 2026 Covering the latest from the platform · Edition #295 TL;DR — Today’s Top 3 Takeaways 1. Claude Will Refuse to Help Build the Next LLM — Start"
+  },
+  {
     "date": "2026-12-18",
     "title": "Claude AI Daily Brief &mdash; December 18, 2026 | Claude Agents Pitch 270 Biology Discoveries",
     "description": "December 18, 2026: Anthropic publishes Claude Conjectures, 270 AI-proposed biology discoveries backed by up to $100M in grants; Claude Sheets, Whiteboards and Motion go GA; and 400+ mathematicians sign a letter condemning Anthropic's obfuscated Lean proofs.",
