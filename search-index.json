@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Claude AI Daily Brief &mdash; December 21, 2026 | Anthropic Tops $2 Trillion, Joins Nasdaq-100",
+    "description": "December 21, 2026: Anthropic closes above a $2 trillion market cap and joins the Nasdaq-100; Bun 1.5's AOT compiler cuts Claude Code memory and CPU 40%; developers organize against Anthropic's pretraining research block; Anthropic open-sources Rattle.",
+    "url": "reports/claude-ai-daily-2026-12-21.html",
+    "headlines": [
+      "Anthropic Tops $2 Trillion",
+      "Joins Nasdaq-100",
+      "Anthropic Tops $2 Trillion, Joins the Nasdaq-100 Today",
+      "Anthropic Open-Sources Rattle, a Language That Proves AI Code Correct",
+      "Bun 1.5 Compiles Claude Code to Machine Code",
+      "Claude Code Adds Gateway Sign-In and Fullscreen Keyboard Controls",
+      "The Research-Block Backlash Gets Organized",
+      "UK Filing: Anthropic Staff Averaged &pound;1.2M in 2025",
+      "Two Markets, Two Verdicts"
+    ],
+    "snippet": "Claude AI Daily Brief — December 21, 2026 | Anthropic Tops $2 Trillion, Joins Nasdaq-100 ● Monday, December 21, 2026 Claude AI Daily Brief — December 21, 2026 Covering the latest from the platform · Edition #296 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Tops $2 Trillion, Joins the Nasdaq-100 Toda"
+  },
+  {
     "date": "2026-12-19",
     "title": "Claude AI Daily Brief &mdash; December 19, 2026 | Claude Will Block LLM Pretraining Research",
     "description": "December 19, 2026: Anthropic says its next Opus model will refuse LLM pretraining research, drawing a fierce developer backlash; Claude's browser agent gets saved logins and 2FA help; Claude Code 2.1.353 adds a self-hosted Agent Proxy.",
