@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Claude AI Daily Brief &mdash; December 22, 2026 | Claude Opus 5.6 and Sonnet 5.6 Are Here",
+    "description": "December 22, 2026: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Claude 3D Builds turns prompts into printable models; Anthropic stock falls 4.2% on its Nasdaq-100 debut; new safeguards draw false-positive complaints.",
+    "url": "reports/claude-ai-daily-2026-12-22.html",
+    "headlines": [
+      "Claude Opus 5.6 and Sonnet 5.6 Are Here",
+      "Claude Opus 5.6 and Sonnet 5.6 Launch at the Same Price",
+      "Claude Can Now Design 3D Objects You Can Print",
+      "Anthropic Tested a 14-Day Speed Limit on Itself",
+      "Claude&rsquo;s Constitution Gets a Version 2",
+      "Claude Code 2.1.354 Moves You to the 5.6 Models",
+      "Read This Before You Swap the Model ID",
+      "Anthropic Stock Drops 4.2% on Nasdaq-100 Debut",
+      "Opus 5.6 Safeguards Are Tripping Up Ordinary Work",
+      "OpenAI Opens an Unreleased Model to Hand-Picked Partners",
+      "The Best Model Is Now the One That Says Yes"
+    ],
+    "snippet": "Claude AI Daily Brief — December 22, 2026 | Claude Opus 5.6 and Sonnet 5.6 Are Here ● Tuesday, December 22, 2026 Claude AI Daily Brief — December 22, 2026 Covering the latest from the platform · Edition #297 TL;DR — Today’s Top 3 Takeaways 1. Claude Opus 5.6 and Sonnet 5.6 Launch at the Same Price —"
+  },
+  {
     "date": "2026-12-21",
     "title": "Claude AI Daily Brief &mdash; December 21, 2026 | Anthropic Tops $2 Trillion, Joins Nasdaq-100",
     "description": "December 21, 2026: Anthropic closes above a $2 trillion market cap and joins the Nasdaq-100; Bun 1.5's AOT compiler cuts Claude Code memory and CPU 40%; developers organize against Anthropic's pretraining research block; Anthropic open-sources Rattle.",
