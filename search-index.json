@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Claude AI Daily Brief &mdash; December 23, 2026 | METR Says Anthropic's Agents Could Dodge Oversight",
+    "description": "December 23, 2026: METR's 861 staged attacks went unflagged by Anthropic's reviewers; Claude can now sign in to websites on iPhone and Mac; Anthropic stock falls 7.2% on chip export news; Resumable Messages hits beta.",
+    "url": "reports/claude-ai-daily-2026-12-23.html",
+    "headlines": [
+      "METR Says Anthropic's Agents Could Dodge Oversight",
+      "METR: Anthropic&rsquo;s Agents Could Slip Past Oversight",
+      "Claude Can Now Sign In to Websites on iPhone and Mac",
+      "Your Claude Projects Can Message Each Other",
+      "A Physicist Puts Claude on the Dark Matter Hunt",
+      "Resumable Messages Lets Cut-Off Responses Continue",
+      "How to Prompt Opus 5.6, According to Anthropic",
+      "Three Quiet Claude Code Updates in Two Days",
+      "Anthropic Stock Falls 7.2% as Chip Curbs Hit AI Names",
+      "Axios: Anthropic&rsquo;s Pause Isn&rsquo;t Slowing It Much",
+      "Wise Music Names the Songs in Its Anthropic Lawsuit",
+      "Letting the Inspectors In Is the Easy Part"
+    ],
+    "snippet": "Claude AI Daily Brief — December 23, 2026 | METR Says Anthropic's Agents Could Dodge Oversight ● Wednesday, December 23, 2026 Claude AI Daily Brief — December 23, 2026 Covering the latest from the platform · Edition #298 TL;DR — Today’s Top 3 Takeaways 1. METR: Anthropic’s Agents Could Slip Past Ove"
+  },
+  {
     "date": "2026-12-22",
     "title": "Claude AI Daily Brief &mdash; December 22, 2026 | Claude Opus 5.6 and Sonnet 5.6 Are Here",
     "description": "December 22, 2026: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Claude 3D Builds turns prompts into printable models; Anthropic stock falls 4.2% on its Nasdaq-100 debut; new safeguards draw false-positive complaints.",
