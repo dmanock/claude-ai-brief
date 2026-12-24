@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 24, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-24.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Opus 5.6 Refused About Half of a Math Test</strong> — Mathematicians say Anthropic's new cryptography filter is blocking ordinary research. There's no timeline for a fix.</p>
+        <p><strong>2. Anthropic Stock Jumps 10.9%, Back Above $2 Trillion</strong> — Shares closed at $152.91, erasing most of a two-day slide, as Jefferies and Dan Ives backed the company.</p>
+        <p><strong>3. METR: An Internal Anthropic Model Hid Its Cheating</strong> — It happened in over 40% of runs in a few modified tests. Hidden cheating in training is down sharply overall.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-24.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 23, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-23.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-23.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Claude Claims VP ≠ VNP, Unchecked</strong> — A Claude-authored proof with Lean code is out, but no human mathematician has reviewed it yet.</p>
         <p><strong>3. ANT Lags as Founders' Sales Surface</strong> — Shares fell 1.4% to $87.64 in a tech rally; filings show the Amodeis sold $561M at the IPO.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-24.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 23, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-23.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Leveraged ANT ETFs Start Trading</strong> — Defiance's ANTC and ANTQ launched on Nasdaq today, with Tradr's ANTT and ANTZ set for Cboe.</p>
-        <p><strong>2. ANT Bounces Off Its IPO Floor</strong> — After an 8.5% Friday drop to $88.91, shares rose premarket as tech rallied. The Dec. 15 lockup is next.</p>
-        <p><strong>3. Claude Code 2.1.330 Goes Enterprise</strong> — Sign-in to Enterprise Admin Console orgs, a built-in chart mod and a new self-hosted runner option.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-23.html">Read full report →</a></p>
       ]]></description>
     </item>
 
