@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta data-pagefind-meta="date" content="2026-12-25">
+  <title>Claude AI Daily Brief &mdash; December 25, 2026 | Claude Helps Expose Live Print-Server Attacks</title>
+  <meta name="description" content="December 25, 2026: Anthropic used Claude to help uncover live attacks on PaperCut print servers, with fixes due December 28; Anthropic stock closes at a record $157.05; a security firm picks apart ten of Claude's cryptography notes.">
+  <meta name="keywords" content="Claude AI, Anthropic, PaperCut, zero-day, AI-generated attacks, ANT stock, record close, crypto-notes, Symbolic Software, Lean, golden library, quantum topology, David Jordan, Export Controls Modernization Act, Sam Altman, Dario Amodei, Exploration Grant Program, Claude Opus 5.6, Claude Code advisor">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.cadb.info/reports/claude-ai-daily-2026-12-25.html">
+  <meta property="og:title" content="Claude AI Daily Brief — December 25, 2026: Claude Helps Expose Live Print-Server Attacks">
+  <meta property="og:description" content="December 25, 2026: Anthropic used Claude to help uncover live attacks on PaperCut print servers, with fixes due December 28; Anthropic stock closes at a record $157.05; a security firm picks apart ten of Claude's cryptography notes.">
+  <meta property="og:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta property="og:site_name" content="Claude AI Daily Brief">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude AI Daily Brief — December 25, 2026: Claude Helps Expose Live Print-Server Attacks">
+  <meta name="twitter:description" content="December 25, 2026: Anthropic used Claude to help uncover live attacks on PaperCut print servers, with fixes due December 28; Anthropic stock closes at a record $157.05; a security firm picks apart ten of Claude's cryptography notes.">
+  <meta name="twitter:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta name="twitter:site" content="@adailyaibrief">
+  <link rel="canonical" href="https://www.cadb.info/reports/claude-ai-daily-2026-12-25.html">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Claude AI Daily Brief — December 25, 2026: Claude Helps Expose Live Print-Server Attacks",
+  "description": "December 25, 2026: Anthropic used Claude to help uncover live attacks on PaperCut print servers, with fixes due December 28; Anthropic stock closes at a record $157.05; a security firm picks apart ten of Claude's cryptography notes.",
+  "datePublished": "2026-12-25T08:00:00-05:00",
+  "author": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.cadb.info/brand/publication-logo-800x800.png"
+    }
+  },
+  "image": "https://www.cadb.info/brand/thumbnail-1200x630.png",
+  "url": "https://www.cadb.info/reports/claude-ai-daily-2026-12-25.html"
+}
+  </script>
+
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f1a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+    nav {
+      background: #0f0f1a;
+      border-bottom: 1px solid #1e1e3a;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 15px; color: #fff; text-decoration: none;
+    }
+    .nav-brand .dot {
+      width: 8px; height: 8px; background: #a78bfa;
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .nav-back { font-size: 13px; color: #64748b; text-decoration: none; transition: color 0.15s; }
+    .nav-back:hover { color: #a78bfa; }
+
+    .hero {
+      background: linear-gradient(160deg, #1a1a2e 0%, #16213e 60%, #0f0f1a 100%);
+      padding: 64px 32px 48px;
+      text-align: center;
+      border-bottom: 1px solid #1e1e3a;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #a78bfa; font-size: 11px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      padding: 5px 12px; border-radius: 100px; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 38px; font-weight: 800; color: #fff; margin-bottom: 12px; letter-spacing: -0.5px; }
+    .hero h1 span { color: #D97757; }
+    .hero p { font-size: 15px; color: #94a3b8; max-width: 480px; margin: 0 auto; line-height: 1.6; }
+
+    .main { max-width: 860px; margin: 0 auto; padding: 48px 32px 64px; }
+
+    .tldr-banner {
+      background: #16213e; border: 1px solid #1e3a5f;
+      border-left: 4px solid #7c3aed; border-radius: 10px;
+      padding: 24px 28px; margin-bottom: 48px;
+    }
+    .tldr-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #7c3aed; margin-bottom: 14px; }
+    .tldr-item { display: flex; gap: 12px; margin-bottom: 10px; font-size: 14px; color: #94a3b8; line-height: 1.55; }
+    .tldr-item:last-child { margin-bottom: 0; }
+    .tldr-num { color: #a78bfa; font-weight: 700; flex-shrink: 0; width: 20px; }
+    .tldr-item strong { color: #e2e8f0; }
+
+    .section { margin-bottom: 52px; }
+    .section-header {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 20px; padding-bottom: 12px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .section-icon { font-size: 18px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #64748b; }
+
+    .card {
+      background: #16213e; border: 1px solid #1e293b;
+      border-radius: 12px; padding: 24px 26px; margin-bottom: 20px;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #334155; }
+    .card h3 { font-size: 18px; font-weight: 700; color: #f1f5f9; margin-bottom: 12px; line-height: 1.35; }
+    .card p { font-size: 14px; color: #94a3b8; line-height: 1.65; margin-bottom: 12px; }
+    .card p:last-of-type { margin-bottom: 16px; }
+    .card code { background: #0f172a; color: #c4b5fd; padding: 1px 6px; border-radius: 4px; font-size: 12.5px; }
+
+    .tag {
+      display: inline-block; font-size: 10px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px;
+      padding: 4px 10px; border-radius: 6px; margin-bottom: 14px;
+    }
+    .tag-breaking { background: rgba(239,68,68,0.15); color: #f87171; }
+    .tag-official { background: rgba(34,197,94,0.12); color: #4ade80; }
+    .tag-dev { background: rgba(59,130,246,0.12); color: #60a5fa; }
+    .tag-community { background: rgba(251,191,36,0.12); color: #fbbf24; }
+    .tag-tip { background: rgba(167,139,250,0.12); color: #c4b5fd; }
+    .tag-analysis { background: rgba(217,119,87,0.12); color: #D97757; }
+
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .source-link {
+      font-size: 12px; color: #60a5fa; text-decoration: none;
+      background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2);
+      padding: 4px 10px; border-radius: 6px; transition: background 0.15s;
+    }
+    .source-link:hover { background: rgba(59,130,246,0.18); }
+
+    footer {
+      border-top: 1px solid #1e1e3a; padding: 32px; text-align: center;
+      font-size: 12px; color: #64748b; line-height: 1.7;
+    }
+    footer a { color: #a78bfa; text-decoration: none; }
+  </style></head>
+
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-brand">
+    <div class="dot"></div>
+    <span style="color:#D97757">Claude AI</span>&nbsp;Daily Brief
+  </a>
+  <a href="../index.html" class="nav-back">&larr; Back to Home</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge"><span>&#9679;</span> Friday, December 25, 2026</div>
+  <h1><span>Claude AI</span> Daily Brief &mdash; December 25, 2026</h1>
+  <p>Covering the latest from the platform &middot; Edition #300</p>
+</div>
+
+<div class="main" data-pagefind-body>
+  <div class="tldr-banner">
+    <div class="tldr-label">TL;DR &mdash; Today&rsquo;s Top 3 Takeaways</div>
+    <div class="tldr-item">
+      <span class="tldr-num">1.</span>
+      <span><strong>Claude Helps Expose Live Attacks on Print Servers</strong> &mdash; PaperCut says attackers are using AI-built exploits and fixes land December 28. Block internet access to affected servers now.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">2.</span>
+      <span><strong>Anthropic Stock Closes at a Record $157.05</strong> &mdash; Shares rose 2.7% in a short Christmas Eve session and topped $160 for the first time along the way.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">3.</span>
+      <span><strong>Security Firm Picks Apart Ten of Claude&rsquo;s Crypto Notes</strong> &mdash; Symbolic Software read all 222 and says the ten weakest prove less than their titles claim.</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128226;</span>
+      <span class="section-title">Official Updates</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Research</span>
+      <h3>Claude Helps Build a 77-Million-Line Math Library</h3>
+      <p>Anthropic and mathematician David Jordan released a computer-checkable library of quantum topology, plus the agent tools used to build it. Claude wrote the code in Lean, a language that checks proofs step by step. It covers 421 headline results, 36 of them open conjectures, across about 356,000 files.</p>
+      <p>The fine print is refreshingly blunt. The project page says no mathematician has refereed the proofs, and most audits were done by AI. Claude also spent about a week trying to prove something that was only meant to be stated. Jordan was a paid Anthropic consultant on the project.</p>
+      <div class="source-links">
+        <a href="https://www.anthropic.com/research/tools-for-a-golden-library" class="source-link">Anthropic</a>
+        <a href="https://github.com/formal-math-library/quantum-topology" class="source-link">GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Holiday</span>
+      <h3>No New Launches, but Your Usage Still Counts Half</h3>
+      <p>Anthropic&rsquo;s newsroom has been quiet since Monday&rsquo;s big launch day, and the status page shows no incidents from December 23 through this morning. If you had a free limit reset, it expired last night.</p>
+      <p>The half-rate deal is still on. Usage counts at half the normal rate until January 3 at 4pm PT on Pro, Max, Ultra, Team and seat-based Enterprise. A good week for that side project.</p>
+      <div class="source-links">
+        <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" class="source-link">Claude Help Center</a>
+        <a href="https://status.claude.com/" class="source-link">Claude Status</a>
+        <a href="https://www.anthropic.com/news" class="source-link">Anthropic News</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128187;</span>
+      <span class="section-title">Developer &amp; API</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">API</span>
+      <h3>Claude 5.6 Now Knows How Fast It Works</h3>
+      <p>Ask an AI how long a job will take and you often get a human&rsquo;s timeline. The API now slips a short note into the system prompt telling Opus 5.6 and Sonnet 5.6 how fast they write, so estimates of their own work land closer to reality.</p>
+      <p>On Opus 5.6, no request parameter turns it off. You aren&rsquo;t billed for the text, but it counts toward the context window and any task budget. If people will be doing the work, say so in your prompt, because the model usually assumes it&rsquo;s the one on the job.</p>
+      <div class="source-links">
+        <a href="https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6" class="source-link">What&rsquo;s New in Opus 5.6</a>
+        <a href="https://claude.com/changelog/better-time-estimates" class="source-link">Claude Changelog</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">Claude Code</span>
+      <h3>Two Claude Code Dates to Put on Your Calendar</h3>
+      <p><strong>January 5:</strong> the advisor, which lets Claude consult a second model mid-task, turns off for subscriptions and Console accounts. AWS and Anthropic-managed Google Cloud setups get until January 20. To keep it, set <code>CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1</code> on version 2.1.353 or later.</p>
+      <p><strong>February 16:</strong> auto mode will need server-side safety checks. Update to Claude Code 2.1.345 or later, including anywhere you run it in scripts or CI. If you use a gateway, make sure it passes requests through unchanged.</p>
+      <div class="source-links">
+        <a href="https://code.claude.com/docs/en/advisor" class="source-link">Advisor Docs</a>
+        <a href="https://claude.com/changelog/auto-mode-changes-february-16" class="source-link">Auto Mode Notice</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#127758;</span>
+      <span class="section-title">Community &amp; Ecosystem</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-breaking">Security</span>
+      <h3>Claude Helps Expose Live Attacks on Print Servers</h3>
+      <p>If your office runs PaperCut NG or MF, read this one first. PaperCut says attackers are using AI-generated, multi-step attacks on print servers that can be reached from the internet. It credits Anthropic&rsquo;s security researchers with spotting suspicious activity, then using Claude to find and reproduce potential exploits in a lab.</p>
+      <p>There&rsquo;s no patch yet. Versions 26.0.8 and 25.0.15 are due December 28 at 11pm UTC (6pm ET). Until then, block public internet access to those servers, including through reverse proxies, and check for signs of a break-in. Version 24 and older won&rsquo;t get a fix. PaperCut hasn&rsquo;t said who is behind it or how many servers were hit.</p>
+      <div class="source-links">
+        <a href="https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/" class="source-link">PaperCut Notice</a>
+        <a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" class="source-link">The Hacker News</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Markets</span>
+      <h3>Anthropic Stock Closes at a Record $157.05</h3>
+      <p>Anthropic rose 2.7% in Thursday&rsquo;s shortened session, beating its previous record close of $155.07 from December 18. It touched $161.87 along the way, its first trip above $160, then gave some back. Market value: about $2.04 trillion.</p>
+      <p>Markets are closed today and reopen Monday. The date to watch is still January 5, when up to 303 million more shares can be sold.</p>
+      <div class="source-links">
+        <a href="https://aktiencheck.de/en/artikel/anthropic-aktie-chartanalyse" class="source-link">Aktiencheck</a>
+        <a href="https://kalkine.com/news/artificial-intelligence/anthropic-nasdaqant-shares-climb-as-ai-and-tech-stocks-extend-year-end-rebound" class="source-link">Kalkine</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Review</span>
+      <h3>Security Firm Picks Apart Ten of Claude&rsquo;s Crypto Notes</h3>
+      <p>Yesterday we said don&rsquo;t cite Anthropic&rsquo;s 222 cryptography notes just yet. Now there&rsquo;s an outside read. Paris firm Symbolic Software went through all of them and detailed the ten it found weakest. Its complaint: the computer-checked proofs hold up, but they prove less than the titles suggest. In one, a password system&rsquo;s proven protection against a quantum attacker runs out after about 80,700 logins.</p>
+      <p>Two caveats. These are the ten worst by design, and the firm says some of the pure-math notes check out cleanly. It also sells cryptography audits, so it has a stake in the argument. Many of the gaps are disclosed in Anthropic&rsquo;s own files.</p>
+      <div class="source-links">
+        <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" class="source-link">Symbolic Software</a>
+        <a href="https://github.com/anthropics/crypto-notes" class="source-link">Anthropic crypto-notes</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Policy</span>
+      <h3>Trump Says He&rsquo;ll Sign the AI Chip Export Bill</h3>
+      <p>So much for the veto talk. President Trump said Thursday he&rsquo;ll sign the Export Controls Modernization Act, though he thinks it &ldquo;can cause lots of problems.&rdquo; It bars sales of top AI chips like Nvidia&rsquo;s Blackwell to companies in China. China has threatened countermeasures. We hadn&rsquo;t seen reports of a signing as of this morning.</p>
+      <p>The Claude angle: the bill also tells the government to identify foreign actors copying American AI models at industrial scale. Anthropic has accused several Chinese labs of doing that to Claude, and it has long backed chip export controls.</p>
+      <div class="source-links">
+        <a href="https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009" class="source-link">ABC News</a>
+        <a href="https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia" class="source-link">Axios</a>
+        <a href="https://anthropic.com/news/detecting-and-preventing-distillation-attacks" class="source-link">Anthropic on Distillation</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Rivals</span>
+      <h3>Altman Wants a Federal Agency to Cap How Smart AI Gets</h3>
+      <p>OpenAI&rsquo;s Sam Altman called Wednesday for a US agency that would set limits on the most powerful AI systems, and eventually on how smart they can be relative to people. He says OpenAI has already slowed down, but gave no numbers.</p>
+      <p>Anthropic&rsquo;s Dario Amodei got there with a different tool. In November he proposed a law making companies wait roughly 60 to 90 days before using a new model to build more advanced ones. Either idea needs Congress.</p>
+      <div class="source-links">
+        <a href="https://stockanalysis.com/news/altman-federal-agency-cap-ai-intelligence/" class="source-link">Stock Analysis</a>
+        <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" class="source-link">TechCrunch</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Grants</span>
+      <h3>Read the Terms Before You Pitch Anthropic Your Research</h3>
+      <p>Anthropic&rsquo;s Exploration Grant Program pays research institutions to test ideas developed with Claude. The Decoder read the terms: applications aren&rsquo;t confidential, and applicants waive claims if Anthropic independently does similar work. Anthropic staff, outside reviewers and Claude may all read what you send.</p>
+      <p>Institutions do keep ownership of their data, results and inventions. The simple move: leave unpublished findings out of the application unless you&rsquo;re fine with others seeing them.</p>
+      <div class="source-links">
+        <a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/" class="source-link">The Decoder</a>
+        <a href="https://conjectures.claude.com/grant-terms" class="source-link">Program Terms</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#129504;</span>
+      <span class="section-title">Analysis</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-analysis">Take</span>
+      <h3>A Checked Proof Is Only as Good as the Question</h3>
+      <p>Two piles of Claude-written math landed this week, and both lean on the same promise: a computer checked it. The critics of the crypto notes aren&rsquo;t saying the checker failed. They&rsquo;re saying it was handed the wrong thing to check. The golden library&rsquo;s own authors name the same risk: a definition that&rsquo;s slightly off, with perfect proofs stacked on top.</p>
+      <p>That&rsquo;s worth remembering far from math. When Claude writes your code and your tests, passing tests tell you the two agree with each other. They don&rsquo;t tell you either one matches what you wanted. The checking is getting cheap. Deciding what to check is still your job.</p>
+      <div class="source-links">
+        <a href="https://www.anthropic.com/research/tools-for-a-golden-library" class="source-link">Anthropic</a>
+        <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" class="source-link">Symbolic Software</a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<footer data-pagefind-ignore="all">
+  <p>
+    <a href="../index.html">Claude AI Daily Brief</a> &mdash;
+    Independent coverage of Claude AI and Anthropic. Not affiliated with Anthropic.
+    &copy; 2026 &middot;
+    <a href="https://twitter.com/adailyaibrief">@adailyaibrief</a>
+  </p>
+</footer>
+
+</body>
+</html>

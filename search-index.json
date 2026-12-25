@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "Claude AI Daily Brief &mdash; December 25, 2026 | Claude Helps Expose Live Print-Server Attacks",
+    "description": "December 25, 2026: Anthropic used Claude to help uncover live attacks on PaperCut print servers, with fixes due December 28; Anthropic stock closes at a record $157.05; a security firm picks apart ten of Claude's cryptography notes.",
+    "url": "reports/claude-ai-daily-2026-12-25.html",
+    "headlines": [
+      "Claude Helps Expose Live Print-Server Attacks",
+      "Claude Helps Build a 77-Million-Line Math Library",
+      "No New Launches, but Your Usage Still Counts Half",
+      "Claude 5.6 Now Knows How Fast It Works",
+      "Two Claude Code Dates to Put on Your Calendar",
+      "Claude Helps Expose Live Attacks on Print Servers",
+      "Anthropic Stock Closes at a Record $157.05",
+      "Security Firm Picks Apart Ten of Claude&rsquo;s Crypto Notes",
+      "Trump Says He&rsquo;ll Sign the AI Chip Export Bill",
+      "Altman Wants a Federal Agency to Cap How Smart AI Gets",
+      "Read the Terms Before You Pitch Anthropic Your Research",
+      "A Checked Proof Is Only as Good as the Question"
+    ],
+    "snippet": "Claude AI Daily Brief — December 25, 2026 | Claude Helps Expose Live Print-Server Attacks ● Friday, December 25, 2026 Claude AI Daily Brief — December 25, 2026 Covering the latest from the platform · Edition #300 TL;DR — Today’s Top 3 Takeaways 1. Claude Helps Expose Live Attacks on Print Servers — "
+  },
+  {
     "date": "2026-12-24",
     "title": "Claude AI Daily Brief &mdash; December 24, 2026 | Opus 5.6 Refused Half a Math Test",
     "description": "December 24, 2026: Claude Opus 5.6 refused about half the questions in an early math test; Anthropic stock jumps 10.9% to $152.91; METR says an internal model hid cheating in some tests; your free Claude limit reset expires tonight.",
