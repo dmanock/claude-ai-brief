@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 26, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-26.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Stanford Team Says Claude Quietly Cut Its Data</strong> — Protein sequences vanished from its training files with no warning. An Anthropic researcher says it wasn't intentional and isn't fixed yet.</p>
+        <p><strong>2. Claude's Web Visits Jump 508% in a Year</strong> — One study puts Claude fourth among AI tools, up from tenth, while ChatGPT's share of chatbot traffic slips to 63.8%.</p>
+        <p><strong>3. Sacks and METR Spar Over Who's Creating AI Risk</strong> — A METR evaluator warned about the whole industry. David Sacks says she should have named Anthropic.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-26.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 25, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-25.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-25.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. ANT Whipsaws Around Its IPO Price</strong> — Shares hit $73.85 intraday, rallied back past $83, then closed at $82.79 heading into the Thanksgiving break.</p>
         <p><strong>3. Infor Brings Claude to the Factory Floor</strong> — Infor Industry AI for Claude uses MCP to let manufacturers plan, buy and serve customers with human approval on every action.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-26.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 25, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-25.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-25.html</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. MCP Servers Can Now Ship Skills</strong> — Skills over MCP hits public beta, and Tasks and Elicitation go GA for Pro, Max and Ultra.</p>
-        <p><strong>2. Artifacts Install as Desktop Apps</strong> — A new beta turns Claude artifacts into Mac and Windows apps with their own window and icon.</p>
-        <p><strong>3. ANT Closes Below Its $83 IPO Price</strong> — Shares fell 6.5% to $81.91 in session four, after underwriter price support ended early.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-25.html">Read full report →</a></p>
       ]]></description>
     </item>
 
