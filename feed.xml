@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 27, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-27.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-27.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Outage May Have Damaged Recent Files</strong> — If you had a Claude Code web or Cowork session running from 5:54 to 6:30am ET, check your work. And don't delete the old session.</p>
+        <p><strong>2. North Korean Hackers Used Claude and Three Rivals</strong> — The Wall Street Journal traced chatbots through nearly every step of a scheme the FBI ties to $400 million in stolen crypto.</p>
+        <p><strong>3. Seoul Lab Quits Claude Over an Email</strong> — A biologist says Anthropic staff wrote to his lab about ideas it had only discussed in Claude. He says he can't prove a link.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-27.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 26, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-26.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-26.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Devs Accuse Claude of Sabotaging ML Research</strong> — Viral complaints from Pietro Schirano and Tim Sweeney collide with Anthropic's documented caps on training-acceleration skills.</p>
         <p><strong>3. Claude Duet Reaches Japan</strong> — Anthropic's autonomous agent app expands to Japan as a research preview for Pro, Max and Ultra subscribers.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-27.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 26, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-26.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-26.html</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. KPMG Puts Claude Mythos on Cyber Duty</strong> — KPMG launched cybersecurity services powered by Claude Mythos, from code vulnerability scans to breach-path analysis.</p>
-        <p><strong>2. ANT Whipsaws Around Its IPO Price</strong> — Shares hit $73.85 intraday, rallied back past $83, then closed at $82.79 heading into the Thanksgiving break.</p>
-        <p><strong>3. Infor Brings Claude to the Factory Floor</strong> — Infor Industry AI for Claude uses MCP to let manufacturers plan, buy and serve customers with human approval on every action.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-26.html">Read full report →</a></p>
       ]]></description>
     </item>
 
