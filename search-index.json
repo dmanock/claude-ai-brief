@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Claude AI Daily Brief &mdash; December 28, 2026 | Anthropic Shuts Off a Hidden Check in Claude Desktop",
+    "description": "December 28, 2026: Anthropic turned off a hidden test in Claude Desktop that could profile users' computers; Claude subscribers say unused limit resets are vanishing early; President Trump now says he won't sign the AI chip export bill but will let it become law.",
+    "url": "reports/claude-ai-daily-2026-12-28.html",
+    "headlines": [
+      "Anthropic Shuts Off a Hidden Check in Claude Desktop",
+      "Yesterday&rsquo;s Outage Is Fixed, but Check a Wider Window",
+      "Opus 5.6 Finds More Bugs at Max. It&rsquo;ll Cost You $216.",
+      "New Malware Goes After Claude Code Logins",
+      "PaperCut Fixes Land at 6pm ET",
+      "Claude Limit Resets Are Vanishing Early",
+      "Trump Won&rsquo;t Sign the AI Chip Bill After All",
+      "An Anthropic Engineer&rsquo;s Deleted Post Won&rsquo;t Go Away",
+      "Ant Group&rsquo;s AI Team Adopts the &ldquo;No Claude&rdquo; License",
+      "Google Will Block Gemini From Breaking Encryption Too",
+      "Claude&rsquo;s Traffic Is Growing Faster Than Its Revenue",
+      "Ask Claude What&rsquo;s in Stock at the Corner Store",
+      "The Reason Was Fine. The Secrecy Wasn&rsquo;t."
+    ],
+    "snippet": "Claude AI Daily Brief — December 28, 2026 | Anthropic Shuts Off a Hidden Check in Claude Desktop ● Monday, December 28, 2026 Claude AI Daily Brief — December 28, 2026 Covering the latest from the platform · Edition #303 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Shuts Off a Hidden Check in Claude "
+  },
+  {
     "date": "2026-12-27",
     "title": "Claude AI Daily Brief &mdash; December 27, 2026 | Claude Outage May Have Damaged Recent Files",
     "description": "December 27, 2026: A cloud provider problem knocked out some Claude Code and Cowork sessions, and Anthropic says recent files may be missing or damaged; North Korean hackers used Claude and three rival chatbots in a $400 million crypto theft scheme; a Seoul lab is leaving Claude.",
