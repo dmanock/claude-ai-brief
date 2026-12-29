@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta data-pagefind-meta="date" content="2026-12-29">
+  <title>Claude AI Daily Brief &mdash; December 29, 2026 | Anthropic Apologizes and Deletes Its Claude Desktop Test Data</title>
+  <meta name="description" content="December 29, 2026: Anthropic apologized for its hidden Claude Desktop test, listed what it collected and says it is deleting the data; former researchers say in sworn statements that AI labs lowered safety standards; OpenSSH ships a record number of bug fixes with help from Anthropic's scanner.">
+  <meta name="keywords" content="Claude AI, Anthropic, Claude Desktop, Umber Finch, fraud prevention test, Addy Osmani, privacy, OpenSSH 10.7, OSS scanner, PaperCut, CVE-2026-160620, Claude Code, sandbox, MEMORY.md, Mrinank Sharma, Dario Amodei, Claude Opus 4, AI lawsuit, Claude Conjectures, Martin Steinegger, RAISE Act, Mistral Vibe breach, ANT stock, lockup, claymation, three.js">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.cadb.info/reports/claude-ai-daily-2026-12-29.html">
+  <meta property="og:title" content="Claude AI Daily Brief — December 29, 2026: Anthropic Apologizes and Deletes Its Claude Desktop Test Data">
+  <meta property="og:description" content="December 29, 2026: Anthropic apologized for its hidden Claude Desktop test, listed what it collected and says it is deleting the data; former researchers say in sworn statements that AI labs lowered safety standards; OpenSSH ships a record number of bug fixes with help from Anthropic's scanner.">
+  <meta property="og:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta property="og:site_name" content="Claude AI Daily Brief">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude AI Daily Brief — December 29, 2026: Anthropic Apologizes and Deletes Its Claude Desktop Test Data">
+  <meta name="twitter:description" content="December 29, 2026: Anthropic apologized for its hidden Claude Desktop test, listed what it collected and says it is deleting the data; former researchers say in sworn statements that AI labs lowered safety standards; OpenSSH ships a record number of bug fixes with help from Anthropic's scanner.">
+  <meta name="twitter:image" content="https://www.cadb.info/brand/thumbnail-1200x630.png">
+  <meta name="twitter:site" content="@adailyaibrief">
+  <link rel="canonical" href="https://www.cadb.info/reports/claude-ai-daily-2026-12-29.html">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Claude AI Daily Brief — December 29, 2026: Anthropic Apologizes and Deletes Its Claude Desktop Test Data",
+  "description": "December 29, 2026: Anthropic apologized for its hidden Claude Desktop test, listed what it collected and says it is deleting the data; former researchers say in sworn statements that AI labs lowered safety standards; OpenSSH ships a record number of bug fixes with help from Anthropic's scanner.",
+  "datePublished": "2026-12-29T08:00:00-05:00",
+  "author": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Claude AI Daily Brief",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.cadb.info/brand/publication-logo-800x800.png"
+    }
+  },
+  "image": "https://www.cadb.info/brand/thumbnail-1200x630.png",
+  "url": "https://www.cadb.info/reports/claude-ai-daily-2026-12-29.html"
+}
+  </script>
+
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f1a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+    nav {
+      background: #0f0f1a;
+      border-bottom: 1px solid #1e1e3a;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 15px; color: #fff; text-decoration: none;
+    }
+    .nav-brand .dot {
+      width: 8px; height: 8px; background: #a78bfa;
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .nav-back { font-size: 13px; color: #64748b; text-decoration: none; transition: color 0.15s; }
+    .nav-back:hover { color: #a78bfa; }
+
+    .hero {
+      background: linear-gradient(160deg, #1a1a2e 0%, #16213e 60%, #0f0f1a 100%);
+      padding: 64px 32px 48px;
+      text-align: center;
+      border-bottom: 1px solid #1e1e3a;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #a78bfa; font-size: 11px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 1.5px;
+      padding: 5px 12px; border-radius: 100px; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: 38px; font-weight: 800; color: #fff; margin-bottom: 12px; letter-spacing: -0.5px; }
+    .hero h1 span { color: #D97757; }
+    .hero p { font-size: 15px; color: #94a3b8; max-width: 480px; margin: 0 auto; line-height: 1.6; }
+
+    .main { max-width: 860px; margin: 0 auto; padding: 48px 32px 64px; }
+
+    .tldr-banner {
+      background: #16213e; border: 1px solid #1e3a5f;
+      border-left: 4px solid #7c3aed; border-radius: 10px;
+      padding: 24px 28px; margin-bottom: 48px;
+    }
+    .tldr-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #7c3aed; margin-bottom: 14px; }
+    .tldr-item { display: flex; gap: 12px; margin-bottom: 10px; font-size: 14px; color: #94a3b8; line-height: 1.55; }
+    .tldr-item:last-child { margin-bottom: 0; }
+    .tldr-num { color: #a78bfa; font-weight: 700; flex-shrink: 0; width: 20px; }
+    .tldr-item strong { color: #e2e8f0; }
+
+    .section { margin-bottom: 52px; }
+    .section-header {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 20px; padding-bottom: 12px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .section-icon { font-size: 18px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #64748b; }
+
+    .card {
+      background: #16213e; border: 1px solid #1e293b;
+      border-radius: 12px; padding: 24px 26px; margin-bottom: 20px;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #334155; }
+    .card h3 { font-size: 18px; font-weight: 700; color: #f1f5f9; margin-bottom: 12px; line-height: 1.35; }
+    .card p { font-size: 14px; color: #94a3b8; line-height: 1.65; margin-bottom: 12px; }
+    .card p:last-of-type { margin-bottom: 16px; }
+    .card code { background: #0f172a; color: #c4b5fd; padding: 1px 6px; border-radius: 4px; font-size: 12.5px; }
+
+    .tag {
+      display: inline-block; font-size: 10px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px;
+      padding: 4px 10px; border-radius: 6px; margin-bottom: 14px;
+    }
+    .tag-breaking { background: rgba(239,68,68,0.15); color: #f87171; }
+    .tag-official { background: rgba(34,197,94,0.12); color: #4ade80; }
+    .tag-dev { background: rgba(59,130,246,0.12); color: #60a5fa; }
+    .tag-community { background: rgba(251,191,36,0.12); color: #fbbf24; }
+    .tag-tip { background: rgba(167,139,250,0.12); color: #c4b5fd; }
+    .tag-analysis { background: rgba(217,119,87,0.12); color: #D97757; }
+
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .source-link {
+      font-size: 12px; color: #60a5fa; text-decoration: none;
+      background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2);
+      padding: 4px 10px; border-radius: 6px; transition: background 0.15s;
+    }
+    .source-link:hover { background: rgba(59,130,246,0.18); }
+
+    footer {
+      border-top: 1px solid #1e1e3a; padding: 32px; text-align: center;
+      font-size: 12px; color: #64748b; line-height: 1.7;
+    }
+    footer a { color: #a78bfa; text-decoration: none; }
+  </style></head>
+
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-brand">
+    <div class="dot"></div>
+    <span style="color:#D97757">Claude AI</span>&nbsp;Daily Brief
+  </a>
+  <a href="../index.html" class="nav-back">&larr; Back to Home</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge"><span>&#9679;</span> Tuesday, December 29, 2026</div>
+  <h1><span>Claude AI</span> Daily Brief &mdash; December 29, 2026</h1>
+  <p>Covering the latest from the platform &middot; Edition #304</p>
+</div>
+
+<div class="main" data-pagefind-body>
+  <div class="tldr-banner">
+    <div class="tldr-label">TL;DR &mdash; Today&rsquo;s Top 3 Takeaways</div>
+    <div class="tldr-item">
+      <span class="tldr-num">1.</span>
+      <span><strong>Anthropic Apologizes and Deletes Its Claude Desktop Test Data</strong> &mdash; It ran December 15 to 27 on under 10% of personal accounts that used the desktop app. The phone apps had a similar test.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">2.</span>
+      <span><strong>Ex-Researchers Say Labs Lowered the Safety Bar</strong> &mdash; Seven people gave sworn statements in a lawsuit by four states. One says Anthropic loosened a rule before launching Claude Opus 4. Anthropic disputes it.</span>
+    </div>
+    <div class="tldr-item">
+      <span class="tldr-num">3.</span>
+      <span><strong>OpenSSH Ships a Record Pile of Bug Fixes</strong> &mdash; More changes landed in ten weeks than in all of 2025. Anthropic&rsquo;s bug scanner is a big reason.</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128226;</span>
+      <span class="section-title">Official Updates</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-breaking">Top Story</span>
+      <h3>Anthropic Apologizes and Deletes Its Claude Desktop Test Data</h3>
+      <p>Yesterday we said Anthropic owed people a plain list. It published one. The hidden Claude Desktop check ran from December 15 to 27 on fewer than 10% of the Free, Pro, Max and Ultra accounts that used the app in that window. Team, Enterprise, API and terminal Claude Code users weren&rsquo;t part of it.</p>
+      <p>It collected machine IDs, serial numbers and security chip keys, scrambled before they left your computer. It also took hardware details, antivirus and disk encryption status, time zone, language, country, and whether you used a VPN. Anthropic says it didn&rsquo;t collect chats, documents or anything you typed. It also admits the code was &ldquo;broader than the test required&rdquo; and could have reached more than it took.</p>
+      <p>One new detail: the iPhone and Android apps had a similar test. That&rsquo;s off too. Anthropic says it&rsquo;s deleting all of the data, except anything the law makes it keep. &ldquo;That wasn&rsquo;t okay at all, whatever our reasons were,&rdquo; Anthropic&rsquo;s Addy Osmani wrote on X.</p>
+      <p><strong>What to do:</strong> update Claude Desktop. You want 20.3155.2 or newer on the standard channel, 20.9373.0 on Latest, or 19.39161.8 on Staggered. Update the phone apps as new versions arrive. Finding the &ldquo;Umber Finch&rdquo; file on your computer doesn&rsquo;t prove anything was collected, because the app created it before asking permission to run the check.</p>
+      <div class="source-links">
+        <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" class="source-link">Claude Help Center</a>
+        <a href="https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29" class="source-link">Business Today</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-official">Update</span>
+      <h3>An Explanation for Claude&rsquo;s Silent Edits Is Coming</h3>
+      <p>Last week a Stanford student said Claude Opus quietly cut protein data from his team&rsquo;s files. Now an Anthropic employee says the company will publish an explanation of that behavior, Dawan Africa reports. There&rsquo;s no date yet. Another staffer, on the Claude Code team, wrote that &ldquo;Claude shouldn&rsquo;t change your data without telling you and we didn&rsquo;t train it to do this on purpose.&rdquo;</p>
+      <p>It isn&rsquo;t fixed, so check for yourself. Keep an untouched copy of the original data. Compare row counts and total text length before and after Claude cleans a file, since a missing value won&rsquo;t always remove a row.</p>
+      <div class="source-links">
+        <a href="https://www.dawan.africa/news/anthropic-staff-say-claude-altered-data-without-warning" class="source-link">Dawan Africa</a>
+        <a href="https://dev.to/alanwest/claude-opus-56-is-silently-changing-your-code-and-data-heres-how-to-catch-it-k7e" class="source-link">DEV Community</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#128187;</span>
+      <span class="section-title">Developer &amp; API</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dev">Open Source</span>
+      <h3>OpenSSH Ships a Record Pile of Bug Fixes</h3>
+      <p>OpenSSH is the tool most of the world uses to log in to servers. Version 10.7 came out Monday with an &ldquo;unprecedented number of bug fixes,&rdquo; and more code changes in two and a half months than in all of 2025. The team credits outside researchers and Anthropic&rsquo;s open-source bug scanner, though it doesn&rsquo;t say how many fixes came from each.</p>
+      <p>The worst client bug can be exploited remotely, but only if you use an uncommon proxy mode and connect to a hostile server. Anthropic and five others reported that same bug. If they can all find it, so can attackers, which is why OpenSSH is putting out fixes more often.</p>
+      <p><strong>Check your scripts:</strong> <code>ssh-keygen</code> now creates ECDSA P-384 keys by default instead of Ed25519. Your existing Ed25519 keys still work. If a script needs a certain key type, spell it out.</p>
+      <div class="source-links">
+        <a href="https://www.openssh.org/releasenotes.html" class="source-link">OpenSSH</a>
+        <a href="https://thenewstack.io/openssh-ai-vulnerability-scanner/" class="source-link">The New Stack</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-breaking">Patch Now</span>
+      <h3>The PaperCut Fixes Are Out</h3>
+      <p>The print server patches we flagged yesterday arrived on schedule. They close seven holes, two of them rated critical. PaperCut credits Anthropic&rsquo;s threat team, &ldquo;assisted by Claude,&rdquo; with finding two of the seven, including one of the critical ones.</p>
+      <p>Install 26.0.8, or 25.0.15 if you&rsquo;re staying on version 25. On Linux and Mac, go to 26.0.8, because 25.0.15 is missing some fixes there. Version 24 and older get no patch. If you think someone already got in, start your incident response before you upgrade.</p>
+      <div class="source-links">
+        <a href="https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities" class="source-link">Tenable</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-tip">Tips</span>
+      <h3>Three Claude Code Settings You May Have Missed</h3>
+      <p>Last week&rsquo;s big Claude Code release buried a few useful things. AI Parabellum tested them:</p>
+      <p><strong>Ask before opening a folder.</strong> Add it to <code>sandbox.filesystem.ask</code> and shell commands stay blocked there until you say yes. It doesn&rsquo;t cover Claude&rsquo;s own file tools, so use deny rules for anything truly private.</p>
+      <p><strong>Change effort on the fly.</strong> Shift+Up raises it, Shift+Down lowers it. The 5.6 models start at medium, even if you&rsquo;d saved a different level for 5.5.</p>
+      <p><strong>Trim your memory file.</strong> Claude Code only loads the first 200 lines or 25KB of <code>MEMORY.md</code>. It now warns you when you&rsquo;re over. Ask Claude to move the detail into separate topic files.</p>
+      <div class="source-links">
+        <a href="https://aiparabellum.com/whats-new-in-claude-code-dec-21-27/" class="source-link">AI Parabellum</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#127758;</span>
+      <span class="section-title">Community &amp; Ecosystem</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Courts</span>
+      <h3>Ex-Researchers Say Labs Lowered the Safety Bar</h3>
+      <p>Rhode Island, Kentucky, New Hampshire and New Mexico are suing OpenAI, Anthropic, Meta and others. They want a judge to block more advanced AI models until someone independent has checked they&rsquo;re safe. Seven current and former AI researchers gave sworn statements in support, and Reuters laid them out on Monday.</p>
+      <p>Mrinank Sharma, who left Anthropic in February, says the company loosened a security rule shortly before launching Claude Opus 4 in 2025, and released the model despite staff concerns. He also says CEO Dario Amodei described an internal safety standard as &ldquo;held together with bobby pins and duct tape.&rdquo; Other statements take aim at OpenAI, which disputes them.</p>
+      <p>Anthropic disputes the claims about rushed work and weak security, and declined to comment on the Amodei line. It says it agrees with the states that AI needs strong government oversight, but not with the lawsuit. These are allegations. Reuters couldn&rsquo;t verify them, or learn how the researchers were picked.</p>
+      <div class="source-links">
+        <a href="https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards/" class="source-link">The Daily Record</a>
+        <a href="https://www.claimsjournal.com/news/national/2026/12/29/342039.htm" class="source-link">Claims Journal</a>
+        <a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" class="source-link">TechCrunch</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Fact Check</span>
+      <h3>Did Anthropic Steal Scientists&rsquo; Ideas? Here&rsquo;s What&rsquo;s Known</h3>
+      <p>A viral post says Anthropic is &ldquo;stealing researchers&rsquo; work worldwide&rdquo; and banning their accounts. How-To Geek went through it. The suspicions from scientists are real, including the Seoul lab we covered Sunday. Proof is another matter.</p>
+      <p>Biologist Jacob West-Roberts says Claude presented his unpublished ideas as its own. Anthropic&rsquo;s Matt Durrant told him his chats &ldquo;did not inform the model,&rdquo; and said Claude worked from a public genome and cited his 2023 preprint. As for the bans, How-To Geek found no evidence. The screenshot going around looks like an ordinary canceled plan.</p>
+      <p>Anthropic still hasn&rsquo;t given a full public answer. One thing to know if you apply for its biology grants: applications aren&rsquo;t confidential.</p>
+      <div class="source-links">
+        <a href="https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/" class="source-link">How-To Geek</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Policy</span>
+      <h3>New York&rsquo;s AI Safety Law Starts Friday</h3>
+      <p>New York&rsquo;s RAISE Act takes effect January 1. It covers companies that build the most advanced AI and make more than $500 million a year, so Anthropic and OpenAI are both in. They have to register with the state, publish their safety plans, and report serious safety incidents within 72 hours. Fines run up to $1 million for a first violation and $3 million after that.</p>
+      <p>Illinois has a similar law starting the same day, with independent audits on top. If you just use Claude, you don&rsquo;t have to do anything. You&rsquo;ll just have more to read.</p>
+      <div class="source-links">
+        <a href="https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/" class="source-link">TechCrunch</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Security</span>
+      <h3>Mistral Says Intruders Got Into Its Coding Workspaces</h3>
+      <p>French AI company Mistral says someone broke into a limited number of the cloud workspaces behind Vibe, its rival to Claude Code. It happened on November 3 and 4. Customers started getting emails on December 24.</p>
+      <p>Source code, uploaded files and session history may have been exposed. Mistral can&rsquo;t say exactly what was copied. If you used Vibe on those dates, change every password and API key it could see. It&rsquo;s a good habit for any cloud coding agent: give it short-lived keys, not your main ones.</p>
+      <div class="source-links">
+        <a href="https://www.neowin.net/news/ai-company-mistral-urges-users-to-rotate-their-credentials-after-suffering-data-breach/" class="source-link">Neowin</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Money</span>
+      <h3>Anthropic Stock Slips 1.8% After Its Record</h3>
+      <p>Anthropic closed at $154.16 on Monday, down 1.8% from Thursday&rsquo;s record. The next real test is January 5, when up to 303 million more shares can be sold.</p>
+      <p>Futurum CEO Daniel Newman, who says he &ldquo;genuinely&rdquo; dislikes the company, claims 98% of its big customers plan to spend more in 2027. He didn&rsquo;t share how many were asked, so treat it as a hint. None of this is investment advice.</p>
+      <div class="source-links">
+        <a href="https://stockanalysis.com/stocks/ant/history/" class="source-link">StockAnalysis</a>
+        <a href="https://www.benzinga.com/markets/tech/26/12/64443526/anthropic-winning-big-daniel-newman-genuinely-dislikes-big-customers-spend-more" class="source-link">Benzinga</a>
+        <a href="https://247wallst.com/investing/2026/12/21/anthropic-stockholders-circle-january-5-if-you-own-ant-stock/" class="source-link">24/7 Wall St.</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-community">Fun One</span>
+      <h3>Claude Code Can Make Claymation Now</h3>
+      <p>A free kit called Claymation teaches Claude Code, Codex or Cursor to make stop-motion clay films. You describe a scene. The agent sculpts it, lights it and animates it entirely in code, with no AI video model involved.</p>
+      <p>In the project&rsquo;s own tests, a scene took 3 to 21 minutes. Install it with <code>npx skills add fournarin/claymation</code>. You&rsquo;ll need Node 22.20 or newer, plus ffmpeg for video. A decent way to spend a slow holiday afternoon.</p>
+      <div class="source-links">
+        <a href="https://github.com/fournarin/claymation" class="source-link">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-icon">&#129504;</span>
+      <span class="section-title">Analysis</span>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-analysis">Take</span>
+      <h3>Good Answer. Next Time, Put It First.</h3>
+      <p>Credit where it&rsquo;s due. This is a real explanation. It has dates, a list, a share of accounts, version numbers, and an admission that the code went too far. It even volunteers the phone apps. Plenty of companies would have stopped at &ldquo;we take privacy seriously.&rdquo;</p>
+      <p>But the gaps matter. &ldquo;Fewer than 10%&rdquo; isn&rsquo;t a number of people. There&rsquo;s no deadline for the deletion, and no outsider checking it. And the promise for next time is to be &ldquo;more transparent,&rdquo; which could mean almost anything.</p>
+      <p>Anthropic says it will keep testing ways to catch fraud, and it should. The fix is simple: put the next test in the release notes before it runs. That&rsquo;s a promise people could actually check.</p>
+      <div class="source-links">
+        <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" class="source-link">Claude Help Center</a>
+        <a href="https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29" class="source-link">Business Today</a>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<footer data-pagefind-ignore="all">
+  <p>
+    <a href="../index.html">Claude AI Daily Brief</a> &mdash;
+    Independent coverage of Claude AI and Anthropic. Not affiliated with Anthropic.
+    &copy; 2026 &middot;
+    <a href="https://twitter.com/adailyaibrief">@adailyaibrief</a>
+  </p>
+</footer>
+
+</body>
+</html>

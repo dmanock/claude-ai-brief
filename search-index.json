@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "Claude AI Daily Brief &mdash; December 29, 2026 | Anthropic Apologizes and Deletes Its Claude Desktop Test Data",
+    "description": "December 29, 2026: Anthropic apologized for its hidden Claude Desktop test, listed what it collected and says it is deleting the data; former researchers say in sworn statements that AI labs lowered safety standards; OpenSSH ships a record number of bug fixes with help from Anthropic's scanner.",
+    "url": "reports/claude-ai-daily-2026-12-29.html",
+    "headlines": [
+      "Anthropic Apologizes and Deletes Its Claude Desktop Test Data",
+      "An Explanation for Claude&rsquo;s Silent Edits Is Coming",
+      "OpenSSH Ships a Record Pile of Bug Fixes",
+      "The PaperCut Fixes Are Out",
+      "Three Claude Code Settings You May Have Missed",
+      "Ex-Researchers Say Labs Lowered the Safety Bar",
+      "Did Anthropic Steal Scientists&rsquo; Ideas? Here&rsquo;s What&rsquo;s Known",
+      "New York&rsquo;s AI Safety Law Starts Friday",
+      "Mistral Says Intruders Got Into Its Coding Workspaces",
+      "Anthropic Stock Slips 1.8% After Its Record",
+      "Claude Code Can Make Claymation Now",
+      "Good Answer. Next Time, Put It First."
+    ],
+    "snippet": "Claude AI Daily Brief — December 29, 2026 | Anthropic Apologizes and Deletes Its Claude Desktop Test Data ● Tuesday, December 29, 2026 Claude AI Daily Brief — December 29, 2026 Covering the latest from the platform · Edition #304 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Apologizes and Deletes It"
+  },
+  {
     "date": "2026-12-28",
     "title": "Claude AI Daily Brief &mdash; December 28, 2026 | Anthropic Shuts Off a Hidden Check in Claude Desktop",
     "description": "December 28, 2026: Anthropic turned off a hidden test in Claude Desktop that could profile users' computers; Claude subscribers say unused limit resets are vanishing early; President Trump now says he won't sign the AI chip export bill but will let it become law.",
