@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — December 30, 2026</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-30.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Desktop Had Two More Device Checks</strong> — One has been removed. The other, from a fraud-detection company called Sift, is still in the app. Neither is on Anthropic's apology page.</p>
+        <p><strong>2. Businesses Push Back on Opus 5.6's 30-Day Data Rule</strong> — Older Opus models let many companies keep nothing on file. With Opus 5.6, they have to qualify first. Free, Pro, Max and Ultra users aren't affected.</p>
+        <p><strong>3. A Hacker Stole Code for Two Google Gemini Models</strong> — It happened over Christmas, through an employee's login. Google hasn't said whether the models themselves were taken.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-30.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 29, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-29.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-29.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Claude Helps Spot a Dwarf Planet</strong> — Three amateurs used Claude to help code a search that found a ~365-mile candidate dwarf planet in Rubin Observatory data.</p>
         <p><strong>3. ANT Pops Despite Data Center Pause</strong> — Shares jump ~6% pre-market even as Queensland pauses review of Anthropic's A$32B data center, with the MSCI add effective Dec 1.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-30.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — November 29, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-11-29.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-11-29.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Anthropic Starts Paying Authors</strong> — The first checks from the $1.5B copyright settlement are out, about $2,203 per work, with the rest tied to a final $450M payment.</p>
-        <p><strong>2. Sabotage Denial Goes Mainstream</strong> — TechCrunch airs new accusations and Anthropic's on-record denial that Claude is trained to sabotage work.</p>
-        <p><strong>3. Opus 4.5 Gets a Retirement Date</strong> — Claude Opus 4.5 retires Jan 22, 2027, so it's time to migrate any pinned model IDs.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-11-29.html">Read full report →</a></p>
       ]]></description>
     </item>
 
