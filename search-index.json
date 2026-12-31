@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Claude AI Daily Brief &mdash; December 31, 2026 | Anthropic Blocked Hackers, Puts Security First",
+    "description": "December 31, 2026: Anthropic says it fought off this week's hacking attempts and will put security first in 2027, even if new Claude models slow down; SpaceX reportedly used Claude to train Grok for over a year; two subscribers sue over the hidden Claude Desktop check.",
+    "url": "reports/claude-ai-daily-2026-12-31.html",
+    "headlines": [
+      "Anthropic Blocked Hackers",
+      "Puts Security First",
+      "Anthropic Blocked Hackers and Puts Security First for 2027",
+      "Double Claude Usage Ends Sunday",
+      "Opus 4.5 Shuts Off January 22. Check Your Code.",
+      "Claude Code&rsquo;s Sandbox Can Still Read Your Passwords File",
+      "Using ByteDance&rsquo;s MCP Servers? Pull Them.",
+      "MCP Says &ldquo;Connection Closed&rdquo;? Here&rsquo;s How to See Why.",
+      "SpaceX Reportedly Used Claude to Train Grok",
+      "Two Subscribers Sue Over Claude Desktop&rsquo;s Hidden Check",
+      "Google Still Hasn&rsquo;t Said If the Models Were Taken",
+      "Anthropic Stock Climbs 2% Anyway",
+      "The Threat Is Real. So Is the Need to Ask."
+    ],
+    "snippet": "Claude AI Daily Brief — December 31, 2026 | Anthropic Blocked Hackers, Puts Security First ● Thursday, December 31, 2026 Claude AI Daily Brief — December 31, 2026 Covering the latest from the platform · Edition #306 TL;DR — Today’s Top 3 Takeaways 1. Anthropic Blocked Hackers and Puts Security First"
+  },
+  {
     "date": "2026-12-30",
     "title": "Claude AI Daily Brief &mdash; December 30, 2026 | Claude Desktop Had Two More Device Checks",
     "description": "December 30, 2026: Developers find two more device checks in Claude Desktop, one still in the app; businesses push back on Claude Opus 5.6's 30-day data retention rule; a hacker steals code for two of Google's Gemini models; Anthropic stock falls 2.5%.",
