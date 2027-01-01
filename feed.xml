@@ -8,6 +8,19 @@
     <atom:link href="https://www.cadb.info/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>Claude AI Daily Brief — January 1, 2027</title>
+      <link>https://www.cadb.info/reports/claude-ai-daily-2027-01-01.html</link>
+      <guid>https://www.cadb.info/reports/claude-ai-daily-2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 -0500</pubDate>
+      <description><![CDATA[
+        <p><strong>1. Claude Sent Your Chat Titles to an Outside Firm</strong> — It went on from June 2024 to December 2026, on every plan. Anthropic says it was a mistake and full chats weren't shared. Restart the app and update your phone.</p>
+        <p><strong>2. Anthropic Promises a Full Privacy Audit</strong> — Its tech chief apologized on New Year's Eve and says it will check every outside company it shares data with.</p>
+        <p><strong>3. Claude Desktop Fixed a Bug That Got Math Wrong</strong> — Some data analysis came out badly wrong with no error, mostly on Macs. If you rely on old results, check them again.</p>
+        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2027-01-01.html">Read full report →</a></p>
+      ]]></description>
+    </item>
+
+    <item>
       <title>Claude AI Daily Brief — December 31, 2026</title>
       <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-31.html</link>
       <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-31.html</guid>
@@ -381,19 +394,6 @@
         <p><strong>2. Congress Wants a Classified Crypto Briefing</strong> — House Democrats asked for a closed-door session with Anthropic, OpenAI, CISA, NIST and ODNI after the post-quantum research.</p>
         <p><strong>3. Sonnet 4.5 Retired on the Claude API</strong> — Requests to Sonnet 4.5 now error and fast mode leaves Opus 4.8; Anthropic points devs to Sonnet 5.5 and Opus 5.5.</p>
         <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-02.html">Read full report →</a></p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Claude AI Daily Brief — December 1, 2026</title>
-      <link>https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html</link>
-      <guid>https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 -0500</pubDate>
-      <description><![CDATA[
-        <p><strong>1. Claude Finds a "Galactic" Quantum Attack</strong> — An unreleased Claude model found a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA; Anthropic says today's systems are safe.</p>
-        <p><strong>2. Anthropic Delays Its Next Model</strong> — Amodei pushes pretraining back at least six weeks to January to harden weight security and alignment, and calls for laws to slow the frontier.</p>
-        <p><strong>3. ANT Rips 16% Into MSCI Day</strong> — Shares closed up 15.86% at $106.45 Monday, about 30% in five sessions, as MSCI index inclusion takes effect today.</p>
-        <p><a href="https://www.cadb.info/reports/claude-ai-daily-2026-12-01.html">Read full report →</a></p>
       ]]></description>
     </item>
 
