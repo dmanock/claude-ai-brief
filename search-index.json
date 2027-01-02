@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Claude AI Daily Brief &mdash; January 2, 2027 | Claude Users Sue Over Shared Chat Titles",
+    "description": "January 2, 2027: Two Claude users sue Anthropic over chat titles sent to Sift; some new Claude accounts in California, Colorado and New York now face an age check; and hidden notes in Claude Desktop's code stopped some AI tools from explaining it.",
+    "url": "reports/claude-ai-daily-2027-01-02.html",
+    "headlines": [
+      "Claude Users Sue Over Shared Chat Titles",
+      "New Claude Accounts in Three States May Face an Age Check",
+      "Double Claude Usage Ends Tomorrow",
+      "Four Claude Code Changes Coming This Week",
+      "One Stuck Claude Code Thread Ate 130 Million Tokens",
+      "Hidden Notes in Claude Desktop Stopped Some AI Tools From Explaining It",
+      "Ask Opus 5.6 to Track Users and It Says Yes",
+      "SpaceX Will Let You Build Rival AI With Grok",
+      "The Best Recap of AI&rsquo;s Wild 2026",
+      "Anthropic Wrote the Best Line in the Lawsuit"
+    ],
+    "snippet": "Claude AI Daily Brief — January 2, 2027 | Claude Users Sue Over Shared Chat Titles ● Saturday, January 2, 2027 Claude AI Daily Brief — January 2, 2027 Covering the latest from the platform · Edition #308 TL;DR — Today’s Top 3 Takeaways 1. Claude Users Sue Over Shared Chat Titles — The case landed on"
+  },
+  {
     "date": "2027-01-01",
     "title": "Claude AI Daily Brief &mdash; January 1, 2027 | Claude Sent Your Chat Titles to an Outside Firm",
     "description": "January 1, 2027: Anthropic admits it sent Claude chat titles to fraud-detection firm Sift for two and a half years; the company promises a full privacy audit; and a Claude Desktop update fixes a bug that could make some number-crunching silently wrong.",
